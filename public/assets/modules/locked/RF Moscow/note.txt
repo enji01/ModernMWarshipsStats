@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: RF Moscow
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/rf-moscow-7gzo9gh9
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. MK-3-305 (305mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: MK3305.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mk-3-305-305mm-3pfy8dcl
+2. 122-K (122mm) [6x | Module (cannon) | Legendary]
+   Saran nama file: 122K.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/122-k-122mm-c1hjues7
+3. RBU-16000 (300mm) [6x | Module (grenade-launcher) | Legendary]
+   Saran nama file: RBU16000.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/rbu-16000-300mm-56xshhgl

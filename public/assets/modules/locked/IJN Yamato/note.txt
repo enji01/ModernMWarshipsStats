@@ -1,0 +1,31 @@
+====================================================================
+KAPAL: IJN Yamato
+Tier III | Battleship | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/ijn-yamato-9e27la0v
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. 46 cm/45 Type 94 (460 mm) [3x | Module (cannon) | Epic]
+   Saran nama file: 46cm45Type94.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/46-cm45-type-94-460-mm-6g3jmxpk
+2. 15.5 cm/60 3rd Year Type (155 mm) [2x | Module (cannon) | Epic]
+   Saran nama file: 155cm603rdYearType.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/155-cm60-3rd-year-type-155-mm-ebjvhaw5
+3. 12.7 cm/40 Type 89 naval gun (127 mm) [6x | Module (cannon) | Epic]
+   Saran nama file: 127cm40Type89navalgun.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/127-cm40-type-89-naval-gun-127-mm-19fwukhm
+4. Nakajima E8N [1x | Aircraft (strike-fighter) | Epic]
+   Saran nama file: NakajimaE8N.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/strike-fighter/nakajima-e8n-qb83irgy
+5. 12.7 cm/40 Type 89 (127 mm) [6x | Module (autocannon) | Epic]
+   Saran nama file: 127cm40Type89.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/127-cm40-type-89-127-mm-69v8nawa
+6. Type 93 (13 mm) [20x | Module (autocannon) | Epic]
+   Saran nama file: Type93.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/type-93-13-mm-bxagm6hg
+7. Type 96 (25 mm) [24x | Module (air-defence) | Epic]
+   Saran nama file: Type96.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/type-96-25-mm-ejvnc5eg

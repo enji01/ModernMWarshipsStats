@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: JS Mogami (FFM-1)
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/js-mogami-ffm-1-9ljpi7f5
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Bofors Mk4 (40 mm) [2x | Module (autocannon) | Epic]
+   Saran nama file: BoforsMk4.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/bofors-mk4-40-mm-4j5o1xjw

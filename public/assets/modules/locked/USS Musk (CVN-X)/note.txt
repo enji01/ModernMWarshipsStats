@@ -1,0 +1,25 @@
+====================================================================
+KAPAL: USS Musk (CVN-X)
+Tier III | Helicarrier | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-musk-cvn-x-9illys4w
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. AGM-101A LRASM [1x | Module (missile-battery) | Rare]
+   Saran nama file: AGM101ALRASM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/agm-101a-lrasm-6z4y4zg0
+2. Air Breaker II [1x | Module (missile-battery) | Common]
+   Saran nama file: AirBreakerII.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/air-breaker-ii-96lj4x0q
+3. TBG (30 mm) [2x | Module (autocannon) | Legendary]
+   Saran nama file: TBG.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/tbg-30-mm-apda8std
+4. THM-960 [2x | Module (air-defence) | Legendary]
+   Saran nama file: THM960.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/thm-960-6vm17juu
+5. RIM-190 Block II [2x | Module (air-defence) | Rare]
+   Saran nama file: RIM190BlockII.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-190-block-ii-33v8j8zy

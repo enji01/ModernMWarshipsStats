@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: USS Defiant (BBG-1)
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-defiant-bbg-1-4hnu8mk7
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Defiant MJ32 [1x | Module (cannon) | Legendary]
+   Saran nama file: DefiantMJ32.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/defiant-mj32-9paydf8v
+2. Breakwater [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: Breakwater.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/breakwater-dco7494f
+3. Ocean Guard [2x | Module (autocannon) | Legendary]
+   Saran nama file: OceanGuard.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/ocean-guard-9507ggqw
+4. RIM-156B [1x | Module (air-defence) | Legendary]
+   Saran nama file: RIM156B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-156b-c21s2g5e

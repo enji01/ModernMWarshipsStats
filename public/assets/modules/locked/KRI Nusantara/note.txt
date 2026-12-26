@@ -1,0 +1,34 @@
+====================================================================
+KAPAL: KRI Nusantara
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/kri-nusantara-6tr2bdxq
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Trisula (310 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: Trisula.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/trisula-310-mm-bjx3dhkl
+2. Type 100 MLRS [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: Type100MLRS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/type-100-mlrs-c62i3465
+3. Cakra (210 mm) [1x | Module (autocannon) | Legendary]
+   Saran nama file: Cakra.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/cakra-210-mm-h307ie22
+4. Agni (127 mm) [8x | Module (autocannon) | Legendary]
+   Saran nama file: Agni.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/agni-127-mm-kb8ccttb
+5. MU90N Hard Kill [2x | Module (autocannon) | Legendary]
+   Saran nama file: MU90NHardKill.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mu90n-hard-kill-5v05yvqz
+6. Pasopati (40 mm) [6x | Module (air-defence) | Legendary]
+   Saran nama file: Pasopati.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/pasopati-40-mm-cc0lzv23
+7. Aksa 16C [4x | Module (air-defence) | Legendary]
+   Saran nama file: Aksa16C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/aksa-16c-30xn1oq0
+8. Natra HEL [3x | Module (air-defence) | Legendary]
+   Saran nama file: NatraHEL.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/natra-hel-675d947j

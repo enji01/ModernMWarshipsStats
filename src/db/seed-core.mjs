@@ -78,9 +78,9 @@ export function seedCatalog(sqlite, dataset) {
       INSERT INTO modules (
         slug, name, description, category, subcategory, rarity, tier, country, control_type, target,
         can_target_surface, can_target_air, can_target_underwater, underwater_launch,
-        how_to_obtain, image_path, release_order, is_locked_only, dpm_base, dpm_max, burst_base, burst_max,
+        how_to_obtain, image_path, release_order, is_locked_only, show_in_catalog, dpm_base, dpm_max, burst_base, burst_max,
         characteristics_json, shop_json, stats_json
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `);
 
     for (const mod of dataset.modules) {
@@ -103,6 +103,7 @@ export function seedCatalog(sqlite, dataset) {
         mod.imagePath,
         mod.releaseOrder ?? 999999,
         mod.isLockedOnly ? 1 : 0,
+        mod.showInCatalog !== false ? 1 : 0,
         mod.dpmBase ?? 0,
         mod.dpmMax ?? 0,
         mod.burstBase ?? 0,
@@ -115,13 +116,13 @@ export function seedCatalog(sqlite, dataset) {
 
     const insertAircraft = sqlite.prepare(`
       INSERT INTO aircraft (
-        slug, name, description, category, rarity, tier, country, how_to_obtain, image_path, release_order, is_locked_only,
+        slug, name, description, category, rarity, tier, country, how_to_obtain, image_path, release_order, is_locked_only, show_in_catalog,
         dpm_base, dpm_max, dpm_surface_base, dpm_surface_max, dpm_air_base, dpm_air_max,
         dpm_underwater_base, dpm_underwater_max,
         burst_base, burst_max, burst_surface_base, burst_surface_max,
         burst_air_base, burst_air_max, burst_underwater_base, burst_underwater_max,
         characteristics_json, shop_json, stats_json, weapons_json
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `);
 
     for (const air of dataset.aircraft) {
@@ -137,6 +138,7 @@ export function seedCatalog(sqlite, dataset) {
         air.imagePath,
         air.releaseOrder ?? 999999,
         air.isLockedOnly ? 1 : 0,
+        air.showInCatalog !== false ? 1 : 0,
         air.dpmBase ?? 0,
         air.dpmMax ?? 0,
         air.dpmSurfaceBase ?? 0,
@@ -162,13 +164,13 @@ export function seedCatalog(sqlite, dataset) {
 
     const insertUuv = sqlite.prepare(`
       INSERT INTO uuvs (
-        slug, name, description, type, rarity, tier, country, how_to_obtain, image_path, release_order, is_locked_only,
+        slug, name, description, type, rarity, tier, country, how_to_obtain, image_path, release_order, is_locked_only, show_in_catalog,
         dpm_base, dpm_max, dpm_surface_base, dpm_surface_max, dpm_air_base, dpm_air_max,
         dpm_underwater_base, dpm_underwater_max,
         burst_base, burst_max, burst_surface_base, burst_surface_max,
         burst_air_base, burst_air_max, burst_underwater_base, burst_underwater_max,
         characteristics_json, shop_json, stats_json, slots_json
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `);
 
     for (const uuv of dataset.uuvs) {
@@ -184,6 +186,7 @@ export function seedCatalog(sqlite, dataset) {
         uuv.imagePath,
         uuv.releaseOrder ?? 999999,
         uuv.isLockedOnly ? 1 : 0,
+        uuv.showInCatalog !== false ? 1 : 0,
         uuv.dpmBase ?? 0,
         uuv.dpmMax ?? 0,
         uuv.dpmSurfaceBase ?? 0,
@@ -219,7 +222,7 @@ function syncTableMetadata(sqlite, tableName, items, hasLockedFlag) {
   const rows = sqlite
     .prepare(
       `SELECT slug, image_path, description, release_order${
-        hasLockedFlag ? ", is_locked_only" : ""
+        hasLockedFlag ? ", is_locked_only, show_in_catalog" : ""
       } FROM ${tableName}`
     )
     .all();
@@ -230,11 +233,12 @@ function syncTableMetadata(sqlite, tableName, items, hasLockedFlag) {
     const desc = it.description ?? "";
     const ro = it.releaseOrder ?? 999999;
     const lo = it.isLockedOnly ? 1 : 0;
+    const sc = it.showInCatalog !== false ? 1 : 0;
     return (
       cur.image_path !== it.imagePath ||
       cur.description !== desc ||
       Number(cur.release_order) !== ro ||
-      (hasLockedFlag && Number(cur.is_locked_only) !== lo)
+      (hasLockedFlag && (Number(cur.is_locked_only) !== lo || Number(cur.show_in_catalog) !== sc))
     );
   });
   if (pending.length === 0) return;
@@ -243,7 +247,7 @@ function syncTableMetadata(sqlite, tableName, items, hasLockedFlag) {
   try {
     const upd = sqlite.prepare(
       `UPDATE ${tableName} SET image_path = ?, description = ?, release_order = ?${
-        hasLockedFlag ? ", is_locked_only = ?" : ""
+        hasLockedFlag ? ", is_locked_only = ?, show_in_catalog = ?" : ""
       } WHERE slug = ?`
     );
     for (const it of pending) {
@@ -253,6 +257,7 @@ function syncTableMetadata(sqlite, tableName, items, hasLockedFlag) {
           it.description ?? "",
           it.releaseOrder ?? 999999,
           it.isLockedOnly ? 1 : 0,
+          it.showInCatalog !== false ? 1 : 0,
           it.slug
         );
       } else {

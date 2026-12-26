@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: ROKS HDF-6000
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/roks-hdf-6000-6f4u5rmd
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Haeseong-5 [2x | Module (missile-battery) | Epic]
+   Saran nama file: Haeseong5.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/haeseong-5-6amxk28g
+2. Pegasus [1x | Module (air-defence) | Epic]
+   Saran nama file: Pegasus.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/pegasus-4lo1o5l0
+3. RIM-156 SM2 [1x | Module (air-defence) | Epic]
+   Saran nama file: RIM156SM2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-156-sm2-9rgde0m4

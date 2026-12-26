@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: JS Musashi Aegis
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/js-musashi-aegis-6wcj7mur
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Type 94 Mod 2 MA (460 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: Type94Mod2MA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/type-94-mod-2-ma-460-mm-vg9l5t7w
+2. B-100 Mod1 (300 mm) [2x | Module (grenade-launcher) | Legendary]
+   Saran nama file: B100Mod1.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/b-100-mod1-300-mm-d1ojfsyz
+3. Mk30 5/38 DP-MA (127 mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: Mk30538DPMA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mk30-538-dp-ma-127-mm-2dhd57f0
+4. Bofors Mk4 MA (40 mm) [4x | Module (air-defence) | Legendary]
+   Saran nama file: BoforsMk4MA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/bofors-mk4-ma-40-mm-a60upve6

@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: TCG Istanbul (F-515)
+Tier II | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/tcg-istanbul-f-515-vwsdk5yr
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. STOP-IL (25 mm) [2x | Module (air-defence) | Epic]
+   Saran nama file: STOPIL.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/stop-il-25-mm-811smkop
+2. SIPER Block 1 [1x | Module (air-defence) | Epic]
+   Saran nama file: SIPERBlock1.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/siper-block-1-49xhywu8

@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: BR Tamandare (F200)
+Tier II | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/br-tamandare-f200-9x1c4yb0
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. CAMM-MRT [1x | Module (air-defence) | Epic]
+   Saran nama file: CAMMMRT.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/camm-mrt-2ys7cxrf

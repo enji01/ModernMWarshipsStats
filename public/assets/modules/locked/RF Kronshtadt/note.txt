@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: RF Kronshtadt
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/rf-kronshtadt-815vfrkh
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Oreshnik [1x | Module (missile-battery) | Legendary]
+   Saran nama file: Oreshnik.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/oreshnik-5nhwkjga
+2. A-390 Perun (390 mm) [1x | Module (cannon) | Legendary]
+   Saran nama file: A390Perun.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/a-390-perun-390-mm-d69qhbfl
+3. Rubin-M [2x | Module (air-defence) | Legendary]
+   Saran nama file: RubinM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rubin-m-1hyr6wx2
+4. ZRK Dobrynya [8x | Module (air-defence) | Legendary]
+   Saran nama file: ZRKDobrynya.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/zrk-dobrynya-dgh1n3g7

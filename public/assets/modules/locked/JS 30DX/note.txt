@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: JS 30DX
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/js-30dx-5r8yzujd
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Type 12 Kai 2 [2x | Module (autocannon) | Epic]
+   Saran nama file: Type12Kai2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/type-12-kai-2-6e5szgd0
+2. 23-Type A-SAM DX [2x | Module (air-defence) | Epic]
+   Saran nama file: 23TypeASAMDX.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/23-type-a-sam-dx-1ifocr8s

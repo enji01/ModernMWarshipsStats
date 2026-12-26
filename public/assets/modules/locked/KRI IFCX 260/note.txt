@@ -1,0 +1,25 @@
+====================================================================
+KAPAL: KRI IFCX 260
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/kri-ifcx-260-1zdpyf3k
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. AGS-155 Mod 2 (155 mm) [2x | Module (cannon) | Epic]
+   Saran nama file: AGS155Mod2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/ags-155-mod-2-155-mm-8ltn62gc
+2. Lantaka-100 (100 mm) [1x | Module (cannon) | Epic]
+   Saran nama file: Lantaka100.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/lantaka-100-100-mm-cr6ne8tm
+3. Lantaka-76 (76 mm) [4x | Module (cannon) | Epic]
+   Saran nama file: Lantaka76.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/lantaka-76-76-mm-bnq0jgv1
+4. IFLDS [3x | Module (air-defence) | Epic]
+   Saran nama file: IFLDS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/iflds-6azlh02g
+5. RIM-161 Block IIB [2x | Module (air-defence) | Epic]
+   Saran nama file: RIM161BlockIIB.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-161-block-iib-4u9sb2vs

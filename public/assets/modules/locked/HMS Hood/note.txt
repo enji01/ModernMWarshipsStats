@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: HMS Hood
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/hms-hood-l577qcc4
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. BL-15 Mk I (380 mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: BL15MkI.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/bl-15-mk-i-380-mm-4nydy9it
+2. QF 5.25 Mark I (133 mm) [8x | Module (cannon) | Legendary]
+   Saran nama file: QF525MarkI.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/qf-525-mark-i-133-mm-6oc9uxs1
+3. Bofors 40 L/60H MK 12 (40 mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: Bofors40L60HMK12.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/bofors-40-l60h-mk-12-40-mm-4pf15p6x
+4. CAMM-MR BH [1x | Module (air-defence) | Legendary]
+   Saran nama file: CAMMMRBH.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/camm-mr-bh-6fgxzt1v

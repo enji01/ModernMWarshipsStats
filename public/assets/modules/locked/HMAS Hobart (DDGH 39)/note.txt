@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: HMAS Hobart (DDGH 39)
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/hmas-hobart-ddgh-39-9foks21l
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Harpoon Block 1G [2x | Module (missile-battery) | Epic]
+   Saran nama file: HarpoonBlock1G.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/harpoon-block-1g-ex6bt2wj
+2. Narwhal-H (20 mm) [2x | Module (autocannon) | Epic]
+   Saran nama file: NarwhalH.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/narwhal-h-20-mm-c9zlrtic
+3. MU90H Hard Kill [2x | Module (autocannon) | Epic]
+   Saran nama file: MU90HHardKill.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mu90h-hard-kill-5esvlhe6

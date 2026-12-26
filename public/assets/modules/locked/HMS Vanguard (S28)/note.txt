@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: HMS Vanguard (S28)
+Tier III | Submarine | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/hms-vanguard-s28-20cqoync
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. UGM-133 Trident II Holbrook [1x | Module (missile-battery) | Epic]
+   Saran nama file: UGM133TridentIIHolbrook.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/ugm-133-trident-ii-holbrook-27uof8df

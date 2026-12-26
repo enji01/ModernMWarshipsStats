@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: JS Izanami
+Tier III | Submarine | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/js-izanami-1fipq1sz
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. HGV Block2A [1x | Module (missile-battery) | Legendary]
+   Saran nama file: HGVBlock2A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/hgv-block2a-14nkb4a9

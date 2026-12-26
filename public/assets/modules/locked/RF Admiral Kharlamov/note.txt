@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: RF Admiral Kharlamov
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/rf-admiral-kharlamov-9mquz8yy
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Iskra [3x | Module (air-defence) | Legendary]
+   Saran nama file: Iskra.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/iskra-37jobaa1
+2. Luchnik-H [4x | Module (air-defence) | Legendary]
+   Saran nama file: LuchnikH.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/luchnik-h-5788qv5u
+3. M-25 Burya [2x | Module (air-defence) | Legendary]
+   Saran nama file: M25Burya.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/m-25-burya-2ewq0rx2

@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: CN Type 051B Shenzhen
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/cn-type-051b-shenzhen-6tz23f5p
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. YJ-12B [2x | Module (missile-battery) | Epic]
+   Saran nama file: YJ12B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/yj-12b-7qjh4xx5
+2. Phantom 3/051B [3x | Module (air-defence) | Epic]
+   Saran nama file: Phantom3051B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/phantom-3051b-1tnh5fc4
+3. FM-3000N/051B [1x | Module (air-defence) | Epic]
+   Saran nama file: FM3000N051B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/fm-3000n051b-7smfvswa

@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: CN ChiXiao
+Tier III | Carrier | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/cn-chixiao-7w1kzoq2
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. H/PJ-95 (280mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: HPJ95.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/hpj-95-280mm-2v0wmzjx

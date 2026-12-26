@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: HMS Fearless (L170)
+Tier III | Assault Landing Ship | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/hms-fearless-l170-2epjvedm
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. MPLS Fearless [2x | Module (autocannon) | Epic]
+   Saran nama file: MPLSFearless.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mpls-fearless-93iya7kj
+2. Aster 30 Fearless [2x | Module (air-defence) | Epic]
+   Saran nama file: Aster30Fearless.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/aster-30-fearless-50a4oobd

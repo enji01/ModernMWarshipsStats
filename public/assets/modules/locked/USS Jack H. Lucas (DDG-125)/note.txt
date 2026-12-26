@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: USS Jack H. Lucas (DDG-125)
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-jack-h-lucas-ddg-125-4c9c5khf
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RIM-116B [3x | Module (air-defence) | Epic]
+   Saran nama file: RIM116B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-116b-anzpa3zl
+2. RIM-161 Block IIB [1x | Module (air-defence) | Epic]
+   Saran nama file: RIM161BlockIIB.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-161-block-iib-4u9sb2vs

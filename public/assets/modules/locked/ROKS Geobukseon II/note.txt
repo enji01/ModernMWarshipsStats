@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: ROKS Geobukseon II
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/roks-geobukseon-ii-37gkq0s6
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Hyunmoo-2C [1x | Module (missile-battery) | Legendary]
+   Saran nama file: Hyunmoo2C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/hyunmoo-2c-6g6x1rke
+2. K239 Chunmoo MLRS [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: K239ChunmooMLRS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/k239-chunmoo-mlrs-cyo122zy
+3. MPUH [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: MPUH.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/mpuh-ekhtpgwr
+4. L-SAM 2 [3x | Module (air-defence) | Legendary]
+   Saran nama file: LSAM2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/l-sam-2-4p6ww0ag

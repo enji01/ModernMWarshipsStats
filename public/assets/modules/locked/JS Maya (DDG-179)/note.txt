@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: JS Maya (DDG-179)
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/js-maya-ddg-179-8qup0vog
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. HCM [1x | Module (missile-battery) | Legendary]
+   Saran nama file: HCM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/hcm-427xiraj
+2. Bofors Mk4 (40 mm) [2x | Module (autocannon) | Epic]
+   Saran nama file: BoforsMk4.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/bofors-mk4-40-mm-4j5o1xjw
+3. RIM-156A [1x | Module (air-defence) | Legendary]
+   Saran nama file: RIM156A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-156a-5fdejngn

@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: CN Type 071
+Tier III | Assault Landing Ship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/cn-type-071-2zimq6nq
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. HQ-16C [1x | Module (air-defence) | Legendary]
+   Saran nama file: HQ16C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hq-16c-c7rchzfw

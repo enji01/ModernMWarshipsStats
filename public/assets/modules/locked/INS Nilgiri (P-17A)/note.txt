@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: INS Nilgiri (P-17A)
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/ins-nilgiri-p-17a-e4ekr138
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Barak-8ERN [1x | Module (air-defence) | Epic]
+   Saran nama file: Barak8ERN.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/barak-8ern-8dp30gdi

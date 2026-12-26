@@ -514,7 +514,7 @@ export function listModulesByCategory(
       `SELECT id, slug, name, category, subcategory, rarity, tier, country, target, how_to_obtain,
               image_path, dpm_base, dpm_max, burst_base, burst_max
        FROM modules
-       WHERE category = ?
+       WHERE category = ? AND show_in_catalog = 1
        ${ORDER_CLAUSE}`
     )
     .all(category) as Array<{
@@ -640,7 +640,7 @@ export function listAircraftByCategory(
       `SELECT id, slug, name, category, rarity, tier, country, how_to_obtain,
               image_path, dpm_base, dpm_max, burst_base, burst_max
        FROM aircraft
-       WHERE category = ?
+       WHERE category = ? AND show_in_catalog = 1
        ${ORDER_CLAUSE}`
     )
     .all(category) as Array<{
@@ -767,7 +767,7 @@ export function listUuvs(client: DatabaseSync = getDefaultSqlite()): UuvSummary[
       `SELECT id, slug, name, type, rarity, tier, country, how_to_obtain,
               image_path, dpm_base, dpm_max, burst_base, burst_max
        FROM uuvs
-       WHERE is_locked_only = 0
+       WHERE show_in_catalog = 1
        ${ORDER_CLAUSE}`
     )
     .all() as Array<{
@@ -934,7 +934,7 @@ export function searchCatalog(
       `SELECT id, slug, name, category, subcategory, rarity, tier, country, target, how_to_obtain,
               image_path, dpm_base, dpm_max, burst_base, burst_max
        FROM modules
-       WHERE (name LIKE ? OR subcategory LIKE ? OR country LIKE ?) AND category != 'aircraft-weapon'
+       WHERE (name LIKE ? OR subcategory LIKE ? OR country LIKE ?) AND show_in_catalog = 1
        ${ORDER_CLAUSE}
        LIMIT 48`
     )
@@ -961,7 +961,7 @@ export function searchCatalog(
       `SELECT id, slug, name, category, rarity, tier, country, how_to_obtain,
               image_path, dpm_base, dpm_max, burst_base, burst_max
        FROM aircraft
-       WHERE name LIKE ? OR category LIKE ? OR country LIKE ?
+       WHERE (name LIKE ? OR category LIKE ? OR country LIKE ?) AND show_in_catalog = 1
        ${ORDER_CLAUSE}
        LIMIT 48`
     )
@@ -986,7 +986,7 @@ export function searchCatalog(
       `SELECT id, slug, name, type, rarity, tier, country, how_to_obtain,
               image_path, dpm_base, dpm_max, burst_base, burst_max
        FROM uuvs
-       WHERE name LIKE ? OR type LIKE ? OR country LIKE ?
+       WHERE (name LIKE ? OR type LIKE ? OR country LIKE ?) AND show_in_catalog = 1
        ${ORDER_CLAUSE}
        LIMIT 48`
     )
@@ -1207,7 +1207,7 @@ export function listSlotCandidates(
               burst_base, burst_max, burst_surface_base, burst_surface_max,
               burst_air_base, burst_air_max, burst_underwater_base, burst_underwater_max
        FROM uuvs
-       WHERE is_locked_only = 0
+       WHERE show_in_catalog = 1
        ${ORDER_CLAUSE}`
     )
     .all() as Array<{

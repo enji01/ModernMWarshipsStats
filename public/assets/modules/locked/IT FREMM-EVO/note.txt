@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: IT FREMM-EVO
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/it-fremm-evo-9fy1wh9q
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. LIONFISH RWS (30 mm) [2x | Module (cannon) | Epic]
+   Saran nama file: LIONFISHRWS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/lionfish-rws-30-mm-cf5sydhk
+2. Bofors M/50F (375 mm) [4x | Module (grenade-launcher) | Epic]
+   Saran nama file: BoforsM50F.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/bofors-m50f-375-mm-ajtdyl6j
+3. MPLS [2x | Module (autocannon) | Legendary]
+   Saran nama file: MPLS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mpls-6pgzpkq1
+4. Aster 30 Block 1NT [1x | Module (air-defence) | Epic]
+   Saran nama file: Aster30Block1NT.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/aster-30-block-1nt-3cc1rpke

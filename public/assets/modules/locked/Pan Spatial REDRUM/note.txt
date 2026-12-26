@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: Pan Spatial REDRUM
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/pan-spatial-redrum-bk6f2pz6
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RDR Launcher (200mm) [2x | Module (grenade-launcher) | Legendary]
+   Saran nama file: RDRLauncher.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/rdr-launcher-200mm-8lnwif8y
+2. Cyclone [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: Cyclone.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/cyclone-aykwj2ba
+3. RIM-156A [2x | Module (air-defence) | Legendary]
+   Saran nama file: RIM156A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-156a-5fdejngn

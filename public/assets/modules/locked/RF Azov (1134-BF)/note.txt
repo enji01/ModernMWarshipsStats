@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: RF Azov (1134-BF)
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-azov-1134-bf-7uxxblwg
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Shtil-A [1x | Module (missile-battery) | Epic]
+   Saran nama file: ShtilA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/shtil-a-87x0cqiz
+2. AK-100A (100 mm) [3x | Module (autocannon) | Epic]
+   Saran nama file: AK100A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/ak-100a-100-mm-b47j8oxz
+3. S-300A Fort [1x | Module (air-defence) | Epic]
+   Saran nama file: S300AFort.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/s-300a-fort-cv5ayq4r

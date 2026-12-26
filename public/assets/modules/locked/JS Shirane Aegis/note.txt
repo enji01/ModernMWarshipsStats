@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: JS Shirane Aegis
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/js-shirane-aegis-53qnc72q
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RUR-5S ASROC [2x | Module (grenade-launcher) | Epic]
+   Saran nama file: RUR5SASROC.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/rur-5s-asroc-75dp7w4f
+2. Type 12 Kai S [2x | Module (autocannon) | Epic]
+   Saran nama file: Type12KaiS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/type-12-kai-s-ei5r7hkc
+3. HPLS S-100 [2x | Module (air-defence) | Epic]
+   Saran nama file: HPLSS100.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hpls-s-100-ervg6447
+4. 23-Type A-SAM-S [2x | Module (air-defence) | Epic]
+   Saran nama file: 23TypeASAMS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/23-type-a-sam-s-7wkrordn

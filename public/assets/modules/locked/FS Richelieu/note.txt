@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: FS Richelieu
+Tier III | Battleship | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/fs-richelieu-ekvmsh1v
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. 380/45 Mle-1935M (380 mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: 38045Mle1935M.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/38045-mle-1935m-380-mm-3ttdv16s
+2. 152/55 Mle-1930M (152 mm) [3x | Module (cannon) | Epic]
+   Saran nama file: 15255Mle1930M.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/15255-mle-1930m-152-mm-8z16f6ql
+3. 100/45 Mle-1930M (100 mm) [4x | Module (autocannon) | Epic]
+   Saran nama file: 10045Mle1930M.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/10045-mle-1930m-100-mm-985kbcu4

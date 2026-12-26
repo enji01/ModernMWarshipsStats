@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: RF Kerch (1134-BM)
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-kerch-139rb0et
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. AK-100-MR-114 (100 mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: AK100MR114.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/ak-100-mr-114-100-mm-6hbak8n3
+2. S-300F Fort [2x | Module (air-defence) | Epic]
+   Saran nama file: S300FFort.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/s-300f-fort-19vyp6aa

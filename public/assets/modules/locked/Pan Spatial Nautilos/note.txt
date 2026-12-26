@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: Pan Spatial Nautilos
+Tier III | Submarine | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/pan-spatial-nautilos-eav580wm
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. SLB-3 [1x | Module (missile-battery) | Epic]
+   Saran nama file: SLB3.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/slb-3-3e4orebq

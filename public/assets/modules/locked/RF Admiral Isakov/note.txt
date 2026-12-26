@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: RF Admiral Isakov
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/rf-admiral-isakov-9yj7hmxx
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. P-1000 Vulcan [2x | Module (missile-battery) | Legendary]
+   Saran nama file: P1000Vulcan.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/p-1000-vulcan-n234n30z
+2. A-280 (280mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: A280.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/a-280-280mm-b4i4rypn
+3. AK-100MA (100mm) [2x | Module (autocannon) | Legendary]
+   Saran nama file: AK100MA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/ak-100ma-100mm-9gyxzr0i

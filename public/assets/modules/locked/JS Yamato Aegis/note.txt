@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: JS Yamato Aegis
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/js-yamato-aegis-db4surkh
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Type 12 SSM (U) [2x | Module (missile-battery) | Legendary]
+   Saran nama file: Type12SSM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/type-12-ssm-u-cex3sc9k
+2. Type 94 Mod 2 (460 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: Type94Mod2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/type-94-mod-2-460-mm-7847wdz1
+3. Mark-45 Mod 2 (127 mm) [8x | Module (cannon) | Legendary]
+   Saran nama file: Mark45Mod2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-45-mod-2-127-mm-1da66xj9
+4. Mk-75 76/62 (76 mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: Mk757662.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mk-75-7662-76-mm-hdi64k78

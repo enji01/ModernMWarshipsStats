@@ -1,0 +1,25 @@
+====================================================================
+KAPAL: FGS Admiral Graf Spee
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/fgs-admiral-graf-spee-9ancrxim
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. SK C/28 (283mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: SKC28.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/sk-c28-283mm-8svcy7br
+2. MGS Launcher (300mm) [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: MGSLauncher.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/mgs-launcher-300mm-n1ej2dtw
+3. DM2A4 SeaHake Mod 4 [2x | Module (torpedo) | Legendary]
+   Saran nama file: DM2A4SeaHakeMod4.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/dm2a4-seahake-mod-4-nzhh9qzm
+4. MLG-27 (27mm) [4x | Module (air-defence) | Epic]
+   Saran nama file: MLG27.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/mlg-27-27mm-5g2u21tb
+5. IRIS-T SLX [2x | Module (air-defence) | Epic]
+   Saran nama file: IRISTSLX.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/iris-t-slx-8ztpbcfn

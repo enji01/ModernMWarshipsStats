@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: CN Project 1143E
+Tier III | Carrier | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/project-1143e-nyklq6y9
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. DF-21DE [1x | Module (missile-battery) | Legendary]
+   Saran nama file: DF21DE.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/df-21de-69tf3hsj
+2. CAC VTOL [1x | Aircraft (strike-fighter) | Legendary]
+   Saran nama file: CACVTOL.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/strike-fighter/cac-vtol-1rd5pmp4
+3. H/PJ-33B/1143E (100 mm) [2x | Module (autocannon) | Legendary]
+   Saran nama file: HPJ33B1143E.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/hpj-33b1143e-100-mm-9kr1di4r

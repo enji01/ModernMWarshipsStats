@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: CN Type 052C Haikou
+Tier II | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/cn-type-052c-haikou-ctx8ix1j
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. YJ-62C [1x | Module (missile-battery) | Epic]
+   Saran nama file: YJ62C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/yj-62c-3mbqjagr

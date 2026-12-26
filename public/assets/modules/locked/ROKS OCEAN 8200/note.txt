@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: ROKS OCEAN 8200
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/roks-ocean-8200-7s6anf5j
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Hyunmoo-4S [2x | Module (missile-battery) | Epic]
+   Saran nama file: Hyunmoo4S.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/hyunmoo-4s-3xig7my3
+2. CRAW X [2x | Module (autocannon) | Epic]
+   Saran nama file: CRAWX.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/craw-x-72ud2olv
+3. L-SAM 2 GP [2x | Module (air-defence) | Epic]
+   Saran nama file: LSAM2GP.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/l-sam-2-gp-gk3n30pg

@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: RF TARK Kirov
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-tark-kirov-ddxv37dy
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. S-300F Fort [1x | Module (air-defence) | Epic]
+   Saran nama file: S300FFort.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/s-300f-fort-5t3wmz16

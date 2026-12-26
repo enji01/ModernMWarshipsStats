@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: RF Admiral Chabanenko
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-admiral-chabanenko-djs80o6e
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Kh-35UC [1x | Module (missile-battery) | Epic]
+   Saran nama file: Kh35UC.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/kh-35uc-9f961o9p
+2. 3K95C Kinzhal [2x | Module (air-defence) | Epic]
+   Saran nama file: 3K95CKinzhal.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/3k95c-kinzhal-56n8fp3t

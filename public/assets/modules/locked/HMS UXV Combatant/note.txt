@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: HMS UXV Combatant
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/hms-uxv-combatant-ex19663a
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. UXV Launcher (375mm) [2x | Module (grenade-launcher) | Epic]
+   Saran nama file: UXVLauncher.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/uxv-launcher-375mm-eavid2qj
+2. Camcopter S-100 [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: CamcopterS100.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/camcopter-s-100-lbp7swp0
+3. CAMM [2x | Module (air-defence) | Epic]
+   Saran nama file: CAMM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/camm-4jihpui1

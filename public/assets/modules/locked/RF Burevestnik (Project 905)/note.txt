@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: RF Burevestnik (Project 905)
+Tier III | Ekranoplan | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-burevestnik-project-905-6q9t2gqz
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RBU-2500/2 (212 mm) [2x | Module (grenade-launcher) | Epic]
+   Saran nama file: RBU25002.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/rbu-25002-212-mm-2z0sp3mg

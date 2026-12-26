@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: RF Admiral Basisty
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-admiral-basisty-740leay9
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. TE-2-03 (533 mm) [2x | Module (torpedo) | Epic]
+   Saran nama file: TE203.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/te-2-03-533-mm-7xvj6icn
+2. 3K95 Kinzhal [2x | Module (air-defence) | Epic]
+   Saran nama file: 3K95Kinzhal.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/3k95-kinzhal-a54fk5q5

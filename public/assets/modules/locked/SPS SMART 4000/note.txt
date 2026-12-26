@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: SPS SMART 4000
+Tier III | Frigate | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/sps-smart-4000-7tcicd5t
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. MPLS SM4 [1x | Module (autocannon) | Legendary]
+   Saran nama file: MPLSSM4.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mpls-sm4-2m9ivupf
+2. CDL MSTS [1x | Module (air-defence) | Legendary]
+   Saran nama file: CDLMSTS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/cdl-msts-5n2v2oc7
+3. SIMBAD-RS [3x | Module (air-defence) | Legendary]
+   Saran nama file: SIMBADRS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/simbad-rs-6kmt7js4

@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: FGS F124
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/fgs-f124-6grl1gwv
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Bofors M/50 (375mm) [2x | Module (grenade-launcher) | Epic]
+   Saran nama file: BoforsM50.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/bofors-m50-375mm-3yaifnth
+2. MLG-27 (27mm) [8x | Module (air-defence) | Epic]
+   Saran nama file: MLG27.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/mlg-27-27mm-5g2u21tb
+3. IRIS-T SLX [1x | Module (air-defence) | Epic]
+   Saran nama file: IRISTSLX.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/iris-t-slx-8ztpbcfn

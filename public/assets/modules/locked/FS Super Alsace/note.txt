@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: FS Super Alsace
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/fs-super-alsace-csmtwwej
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Modele 1935 (380 mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: Modele1935.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/modele-1935-380-mm-6kfsawdn
+2. Modele 1930 (100 mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: Modele1930.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/modele-1930-100-mm-1e9q71gj
+3. Aster 30 Block 2 BMD [1x | Module (air-defence) | Legendary]
+   Saran nama file: Aster30Block2BMD.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/aster-30-block-2-bmd-b3n1pter

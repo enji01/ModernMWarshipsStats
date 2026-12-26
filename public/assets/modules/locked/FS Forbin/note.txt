@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: FS Forbin
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/fs-forbin-bancmaay
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. MU90 Hard Kill [1x | Module (autocannon) | Epic]
+   Saran nama file: MU90HardKill.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mu90-hard-kill-44z4olau
+2. Modele F2 (20 mm) [2x | Module (autocannon) | Epic]
+   Saran nama file: ModeleF2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/modele-f2-20-mm-vjnzx5dh
+3. Narwhal (20 mm) [2x | Module (autocannon) | Epic]
+   Saran nama file: Narwhal.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/narwhal-20-mm-ea00etdp
+4. Sadral-F [3x | Module (air-defence) | Epic]
+   Saran nama file: SadralF.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/sadral-f-9yu10h1q

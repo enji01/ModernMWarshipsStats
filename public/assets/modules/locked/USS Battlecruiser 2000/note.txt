@@ -1,0 +1,28 @@
+====================================================================
+KAPAL: USS Battlecruiser 2000
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-battlecruiser-2000-681sg7z6
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Seasentry (324mm) [1x | Module (missile-battery) | Epic]
+   Saran nama file: Seasentry.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/seasentry-324mm-3fycktm0
+2. Thunderpulse [1x | Module (missile-battery) | Epic]
+   Saran nama file: Thunderpulse.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/thunderpulse-26h8x3ax
+3. MGM-125 Serpentfire [1x | Module (missile-battery) | Epic]
+   Saran nama file: MGM125Serpentfire.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/mgm-125-serpentfire-dr1f7ds8
+4. BCC-2000 [2x | Module (air-defence) | Epic]
+   Saran nama file: BCC2000.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/bcc-2000-d61p1phb
+5. BCL-2000 [2x | Module (air-defence) | Epic]
+   Saran nama file: BCL2000.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/bcl-2000-1x5e35uh
+6. SAM-175 Skysaber [2x | Module (air-defence) | Legendary]
+   Saran nama file: SAM175Skysaber.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/sam-175-skysaber-8tqi0807

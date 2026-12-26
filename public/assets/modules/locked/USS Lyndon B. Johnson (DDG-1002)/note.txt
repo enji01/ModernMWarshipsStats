@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: USS Lyndon B. Johnson (DDG-1002)
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-lyndon-b-johnson-ddg-1002-2ywf6g7d
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. CRAW 1002 [2x | Module (autocannon) | Legendary]
+   Saran nama file: CRAW1002.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/craw-1002-2dvz3rm7
+2. Excalibur PERHEL Mk2 [3x | Module (air-defence) | Legendary]
+   Saran nama file: ExcaliburPERHELMk2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/excalibur-perhel-mk2-edgcn9cg

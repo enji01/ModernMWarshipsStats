@@ -1,0 +1,31 @@
+====================================================================
+KAPAL: Pan Spatial Sawtooth
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/pan-spatial-sawtooth-by8fjw5t
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. SWT Yosemite [2x | Module (missile-battery) | Legendary]
+   Saran nama file: SWTYosemite.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/swt-yosemite-7vjvxbr3
+2. SWT Granite (400 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: SWTGranite.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/swt-granite-400-mm-dk52hoja
+3. SWT Iron [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: SWTIron.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/swt-iron-2wcn7g9r
+4. SWT Medusa [2x | Module (autocannon) | Legendary]
+   Saran nama file: SWTMedusa.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/swt-medusa-1hpzx4e9
+5. SWT Sword [3x | Module (air-defence) | Legendary]
+   Saran nama file: SWTSword.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/swt-sword-7urb0l0r
+6. SWT Hydra (30 mm) [4x | Module (air-defence) | Legendary]
+   Saran nama file: SWTHydra.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/swt-hydra-30-mm-232xok64
+7. SWT RIM [2x | Module (air-defence) | Legendary]
+   Saran nama file: SWTRIM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/swt-rim-47rz83f0

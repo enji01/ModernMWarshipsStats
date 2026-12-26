@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: ROKS BULGASARI (BBG-01)
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/roks-bulgasari-bbg-01-chtvrowj
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. K-406L/50 (406 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: K406L50.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/k-406l50-406-mm-ct239q3l
+2. Cheongwang Block 1 [4x | Module (air-defence) | Legendary]
+   Saran nama file: CheongwangBlock1.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/cheongwang-block-1-eg7pbpxy

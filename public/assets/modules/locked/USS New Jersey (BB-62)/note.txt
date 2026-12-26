@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: USS New Jersey (BB-62)
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-new-jersey-bb-62-b8bsrvtr
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Mark 7N (406 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: Mark7N.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-7n-406-mm-bvefuj9h
+2. Mark 12-N (127 mm) [6x | Module (autocannon) | Legendary]
+   Saran nama file: Mark12N.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mark-12-n-127-mm-451f2yoj
+3. Bofors 40 L/60 MK 12-N (40 mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: Bofors40L60MK12N.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/bofors-40-l60-mk-12-n-40-mm-f4phvt2l
+4. F-35B [1x | Aircraft (strike-fighter) | Legendary]
+   Saran nama file: F35B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/strike-fighter/f-35b-5eunpjvi

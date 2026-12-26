@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: USS Missouri (BB-63)
+Tier III | Battleship | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-missouri-bb-63-evcciigv
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Mark 7 (406 mm) [3x | Module (cannon) | Epic]
+   Saran nama file: Mark7.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-7-406-mm-4ir0bfwz
+2. Mark 12 (127 mm) [6x | Module (cannon) | Epic]
+   Saran nama file: Mark12.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-12-127-mm-cnhocx4q
+3. Bofors Quadro (40 mm) [2x | Module (cannon) | Epic]
+   Saran nama file: BoforsQuadro.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/bofors-quadro-40-mm-7j2hpesf

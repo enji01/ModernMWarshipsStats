@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: CN Chengying
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/cn-chengying-5e4v0jnl
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. DF-15B [3x | Module (missile-battery) | Legendary]
+   Saran nama file: DF15B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/df-15b-adlds84o
+2. Haiyang Shan [1x | Module (cannon) | Legendary]
+   Saran nama file: HaiyangShan.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/haiyang-shan-80v92uot
+3. HQ-19 [2x | Module (air-defence) | Legendary]
+   Saran nama file: HQ19.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hq-19-ajjso19m

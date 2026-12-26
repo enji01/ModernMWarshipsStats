@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: USS Michael Monsoor (DDG-1001)
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-michael-monsoor-ddg-1001-7s3yu3vv
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. NSM [2x | Module (missile-battery) | Epic]
+   Saran nama file: NSM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/nsm-8r495u5a
+2. AGS-155 Block I (155mm) [2x | Module (cannon) | Epic]
+   Saran nama file: AGS155BlockI.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/ags-155-block-i-155mm-c3gabnvs
+3. RIM-161 Block IIB [2x | Module (air-defence) | Epic]
+   Saran nama file: RIM161BlockIIB.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-161-block-iib-4u9sb2vs

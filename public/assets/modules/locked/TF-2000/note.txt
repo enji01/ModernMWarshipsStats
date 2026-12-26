@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: TF-2000
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/tf-2000-cvt4hdyc
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. SMASH (30mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: SMASH.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/smash-30mm-58q0d7hg
+2. G-40 [2x | Module (air-defence) | Legendary]
+   Saran nama file: G40.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/g-40-9pq4ppuh

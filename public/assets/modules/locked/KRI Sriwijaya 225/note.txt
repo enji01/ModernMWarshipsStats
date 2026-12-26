@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: KRI Sriwijaya 225
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/kri-sriwijaya-225-73a3x1fs
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Garuda EMRG (127 mm) [1x | Module (cannon) | Legendary]
+   Saran nama file: GarudaEMRG.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/garuda-emrg-127-mm-8zvv4hoj

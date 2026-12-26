@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: USS Montana (BB-67)
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-montana-bb-67-9y4l2u5u
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. 16"/50 Mark 7 (406 mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: 1650Mark7.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/1650-mark-7-406-mm-ccdcped3
+2. 5"/54 Mark 16 (127 mm) [6x | Module (cannon) | Legendary]
+   Saran nama file: 554Mark16.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/554-mark-16-127-mm-cddw0uxt
+3. Bofors 40 L/60 MK 12 (40 mm) [6x | Module (autocannon) | Legendary]
+   Saran nama file: Bofors40L60MK12.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/bofors-40-l60-mk-12-40-mm-b9336khb

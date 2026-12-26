@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: RF Strazh
+Tier III | Submarine | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-strazh-9flih21h
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. P-800 Yashma [1x | Module (missile-battery) | Epic]
+   Saran nama file: P800Yashma.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/p-800-yashma-87evhne6
+2. A-22M (140 mm) [2x | Module (grenade-launcher) | Epic]
+   Saran nama file: A22M.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/a-22m-140-mm-1oktber7
+3. UPAM-122 Groza (122 mm) [1x | Module (cannon) | Epic]
+   Saran nama file: UPAM122Groza.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/upam-122-groza-122-mm-9yknzd2h
+4. Camcopter Strazh [1x | Aircraft (helicopter) | Epic]
+   Saran nama file: CamcopterStrazh.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/camcopter-strazh-3yxjr6fu

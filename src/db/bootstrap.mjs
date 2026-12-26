@@ -53,6 +53,7 @@ export function initializeSchema(sqlite) {
       image_path TEXT NOT NULL,
       release_order INTEGER NOT NULL DEFAULT 999999,
       is_locked_only INTEGER NOT NULL DEFAULT 0,
+      show_in_catalog INTEGER NOT NULL DEFAULT 1,
       dpm_base REAL NOT NULL DEFAULT 0,
       dpm_max REAL NOT NULL DEFAULT 0,
       burst_base REAL NOT NULL DEFAULT 0,
@@ -75,6 +76,7 @@ export function initializeSchema(sqlite) {
       image_path TEXT NOT NULL,
       release_order INTEGER NOT NULL DEFAULT 999999,
       is_locked_only INTEGER NOT NULL DEFAULT 0,
+      show_in_catalog INTEGER NOT NULL DEFAULT 1,
       dpm_base REAL NOT NULL DEFAULT 0,
       dpm_max REAL NOT NULL DEFAULT 0,
       dpm_surface_base REAL NOT NULL DEFAULT 0,
@@ -110,6 +112,7 @@ export function initializeSchema(sqlite) {
       image_path TEXT NOT NULL,
       release_order INTEGER NOT NULL DEFAULT 999999,
       is_locked_only INTEGER NOT NULL DEFAULT 0,
+      show_in_catalog INTEGER NOT NULL DEFAULT 1,
       dpm_base REAL NOT NULL DEFAULT 0,
       dpm_max REAL NOT NULL DEFAULT 0,
       dpm_surface_base REAL NOT NULL DEFAULT 0,
@@ -175,5 +178,6 @@ export function initializeSchema(sqlite) {
     ensureColumn(sqlite, tbl, "description", "TEXT NOT NULL DEFAULT ''");
     ensureColumn(sqlite, tbl, "release_order", "INTEGER NOT NULL DEFAULT 999999");
     ensureColumn(sqlite, tbl, "is_locked_only", "INTEGER NOT NULL DEFAULT 0");
+    ensureColumn(sqlite, tbl, "show_in_catalog", "INTEGER NOT NULL DEFAULT 1");
   }
 }

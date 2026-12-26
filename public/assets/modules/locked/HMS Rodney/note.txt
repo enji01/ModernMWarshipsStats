@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: HMS Rodney
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/hms-rodney-4069jfe4
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. BL-16 Mk I (406 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: BL16MkI.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/bl-16-mk-i-406-mm-av3hlbx2
+2. BL-6 Mk XXII (152 mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: BL6MkXXII.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/bl-6-mk-xxii-152-mm-388nq0ab
+3. Wildcat HMA 2R [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: WildcatHMA2R.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/wildcat-hma-2r-9bx8rwwo
+4. Aster 30R [1x | Module (air-defence) | Legendary]
+   Saran nama file: Aster30R.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/aster-30r-1e8p5q56

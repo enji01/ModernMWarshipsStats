@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: ROKS Ghost Commander
+Tier III | Assault Carrier | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/roks-ghost-commander-ax0b5h1a
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. KSAM [5x | Module (air-defence) | Rare]
+   Saran nama file: KSAM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/ksam-e7pavhev
+2. L-SAM [2x | Module (air-defence) | Epic]
+   Saran nama file: LSAM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/l-sam-1akzqtyf
