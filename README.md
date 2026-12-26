@@ -40,14 +40,14 @@ node -v
 Pilih folder tempat kamu mau menyimpan proyek (misalnya `Documents`), lalu jalankan:
 
 ```powershell
-git clone https://github.com/enji01/mwstats.git
-cd mwstats
+git clone https://github.com/enji01/ModernMWarshipsStats.git
+cd ModernMWarshipsStats
 ```
 
 ---
 
 ### Langkah 3 — Install Paket yang Dibutuhkan
-Di dalam folder `mwstats`, jalankan perintah berikut:
+Di dalam folder proyek (`ModernMWarshipsStats`), jalankan perintah berikut:
 
 **Jika memakai Windows PowerShell:**
 ```powershell
@@ -86,18 +86,22 @@ Setelah muncul tulisan **`Ready`** di terminal:
 ### Langkah 5 — Cara Menyalakan Ulang di Hari Berikutnya & Cara Update
 
 - **Menyalakan lagi tanpa ada perubahan kode:**
-  Buka terminal di folder `mwstats`, cukup jalankan:
+  Buka terminal di folder proyek, cukup jalankan:
   ```powershell
   npm.cmd run start
   ```
 - **Mengambil update terbaru dari GitHub (`git pull`):**
   1. Jika server masih jalan, matikan dulu dengan `Ctrl + C`.
-  2. Tarik update terbaru lalu build ulang & jalankan:
+  2. Jika kamu dulu `clone` sebelum nama repo diganti, pastikan URL remote sudah diperbarui sekali saja:
+     ```powershell
+     git remote set-url origin https://github.com/enji01/ModernMWarshipsStats.git
+     ```
+  3. Tarik update terbaru lalu build ulang & jalankan:
      ```powershell
      git pull origin main
      npm.cmd run build ; npm.cmd run start
      ```
-  3. **Preset aman:** Preset kustomisasi yang sudah kamu simpan di `./data/mwstats.db` **tidak akan terhapus** saat kamu update atau restart server.
+  4. **Preset aman:** Preset kustomisasi yang sudah kamu simpan di `./data/mwstats.db` **tidak akan terhapus** saat kamu update atau restart server.
 
 ---
 
