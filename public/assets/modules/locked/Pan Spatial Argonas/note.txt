@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: Pan Spatial Argonas
+Tier III | Ekranoplan | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/pan-spatial-argonas-cpa5zsxm
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. AM-222 Plasma [1x | Module (missile-battery) | Legendary]
+   Saran nama file: AM222Plasma.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/am-222-plasma-1glmb1ku
+2. Argonas EMRG (120mm) [1x | Module (cannon) | Legendary]
+   Saran nama file: ArgonasEMRG.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/argonas-emrg-120mm-7nptkwc8
+3. AT-3 [2x | Module (torpedo) | Legendary]
+   Saran nama file: AT3.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/at-3-8lprwbhl

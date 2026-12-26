@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: CN Type 054B
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/cn-type-054b-5hrrtk9i
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. TL-30C [2x | Module (missile-battery) | Epic]
+   Saran nama file: TL30C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/tl-30c-5kpfuu5u
+2. PJE087B (100 mm) [1x | Module (cannon) | Epic]
+   Saran nama file: PJE087B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/pje087b-100-mm-d3qy0hj8
+3. YU-10 (533mm) [2x | Module (torpedo) | Epic]
+   Saran nama file: YU10.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/yu-10-533mm-b1fydn9s
+4. HQ-16C [2x | Module (air-defence) | Legendary]
+   Saran nama file: HQ16C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hq-16c-c7rchzfw

@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: RF Project 1165 Svarog
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/rf-project-1165-svarog-d8e4s6kx
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. P-1000 Vulkan LK [2x | Module (missile-battery) | Legendary]
+   Saran nama file: P1000VulkanLK.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/p-1000-vulkan-lk-2dfy2j0d
+2. S-300 Fort [2x | Module (air-defence) | Legendary]
+   Saran nama file: S300Fort.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/s-300-fort-e1skmly0

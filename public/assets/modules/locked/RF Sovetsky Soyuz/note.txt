@@ -1,0 +1,25 @@
+====================================================================
+KAPAL: RF Sovetsky Soyuz
+Tier II | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/rf-sovetsky-soyuz-1z7wzejn
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. B-37/50 (406 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: B3750.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/b-3750-406-mm-41ou11qp
+2. B-38/57 (152 mm) [6x | Module (cannon) | Legendary]
+   Saran nama file: B3857.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/b-3857-152-mm-ctiqzuip
+3. KOR-2 [1x | Aircraft (strike-fighter) | Legendary]
+   Saran nama file: KOR2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/strike-fighter/kor-2-4fctk2r4
+4. B-34/56 (100 mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: B3456.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/b-3456-100-mm-66cgpxvt
+5. 70-K/67 (37 mm) [8x | Module (air-defence) | Legendary]
+   Saran nama file: 70K67.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/70-k67-37-mm-7eqmzkh5

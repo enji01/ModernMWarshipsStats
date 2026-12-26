@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: USS San Antonio (LPD-17)
+Tier III | Assault Landing Ship | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-san-antonio-lpd-17-83h504qy
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RIM-156A [1x | Module (air-defence) | Legendary]
+   Saran nama file: RIM156A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-156a-5fdejngn

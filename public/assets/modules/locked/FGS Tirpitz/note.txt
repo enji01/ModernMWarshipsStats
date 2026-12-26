@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: FGS Tirpitz
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/fgs-tirpitz-2x4vjcbx
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. SK C/34VT (380 mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: SKC34VT.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/sk-c34vt-380-mm-1oyt9tyh
+2. SK C/37 (150 mm) [6x | Module (cannon) | Legendary]
+   Saran nama file: SKC37.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/sk-c37-150-mm-d4jlsxrh
+3. DM2AT [2x | Module (torpedo) | Legendary]
+   Saran nama file: DM2AT.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/dm2at-2jt2gqhf
+4. Sea Blade [4x | Module (air-defence) | Legendary]
+   Saran nama file: SeaBlade.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/sea-blade-a09i1sfj

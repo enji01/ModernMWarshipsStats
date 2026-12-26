@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: CN Project CG90
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/cn-project-cg90-eb7m9t1g
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. PJE087 (100 mm) [4x | Module (cannon) | Epic]
+   Saran nama file: PJE087.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/pje087-100-mm-dn5zozil
+2. Project 640-3 [1x | Module (air-defence) | Epic]
+   Saran nama file: Project6403.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/project-640-3-ef8i735s

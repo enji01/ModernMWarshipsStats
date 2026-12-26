@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: USS Arkansas (CGN-41)
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-arkansas-cgn-41-6v9740y5
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. BGM-109 Tomahawk Block IV [1x | Module (missile-battery) | Epic]
+   Saran nama file: BGM109TomahawkBlockIV.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/bgm-109-tomahawk-block-iv-8zm3q1il
+2. MK 38 Mod 4 (30mm) [6x | Module (autocannon) | Epic]
+   Saran nama file: MK38Mod4.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mk-38-mod-4-30mm-f3mhg69c

@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: JS Ibuki (ASEV-1001)
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/js-ibuki-asev-1001-62xgdloq
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Tomahawk Block VA [2x | Module (missile-battery) | Legendary]
+   Saran nama file: TomahawkBlockVA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/tomahawk-block-va-b9wb25kf
+2. Type 12 Kai [1x | Module (autocannon) | Legendary]
+   Saran nama file: Type12Kai.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/type-12-kai-bh4k3r51
+3. HPLS I-100 [4x | Module (air-defence) | Legendary]
+   Saran nama file: HPLSI100.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hpls-i-100-28ev9756
+4. 23-Type A-SAM [1x | Module (air-defence) | Legendary]
+   Saran nama file: 23TypeASAM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/23-type-a-sam-axhwstz2

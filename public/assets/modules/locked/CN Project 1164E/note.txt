@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: CN Project 1164E
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/cn-project-1164e-daga2tvi
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. DF-21D [1x | Module (missile-battery) | Legendary]
+   Saran nama file: DF21D.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/df-21d-14uzzdj7
+2. CX-1A [1x | Module (missile-battery) | Legendary]
+   Saran nama file: CX1A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/cx-1a-38is313o
+3. HQ-16C [2x | Module (air-defence) | Legendary]
+   Saran nama file: HQ16C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hq-16c-c7rchzfw

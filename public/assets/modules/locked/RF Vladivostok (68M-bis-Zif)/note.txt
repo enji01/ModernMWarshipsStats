@@ -1,0 +1,28 @@
+====================================================================
+KAPAL: RF Vladivostok (68M-bis-Zif)
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-vladivostok-dlhbnv8p
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. 3M44 Progress [1x | Module (grenade-launcher) | Epic]
+   Saran nama file: 3M44Progress.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/3m44-progress-akhfnmlb
+2. MK-5Bis (152 mm) [4x | Module (cannon) | Epic]
+   Saran nama file: MK5Bis.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mk-5bis-152-mm-bwflszao
+3. SM-5-1Bis (100 mm) [6x | Module (cannon) | Epic]
+   Saran nama file: SM51Bis.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/sm-5-1bis-100-mm-aogv8vwq
+4. ZIF-68-1 (45 mm) [3x | Module (cannon) | Epic]
+   Saran nama file: ZIF681.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/zif-68-1-45-mm-3bkgonuk
+5. M-2 Volhov-M [2x | Module (air-defence) | Epic]
+   Saran nama file: M2VolhovM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/m-2-volhov-m-8x4r84l7
+6. AK-230 (30 mm) [10x | Module (air-defence) | Epic]
+   Saran nama file: AK230.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/ak-230-30-mm-8l91cbuv

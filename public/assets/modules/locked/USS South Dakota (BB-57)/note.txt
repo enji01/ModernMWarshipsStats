@@ -1,0 +1,25 @@
+====================================================================
+KAPAL: USS South Dakota (BB-57)
+Tier II | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-south-dakota-bb-57-707cidu6
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. 16"/45 Mark 6 (406 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: 1645Mark6.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/1645-mark-6-406-mm-4hon0w88
+2. Mark 12SD (127 mm) [8x | Module (cannon) | Legendary]
+   Saran nama file: Mark12SD.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-12sd-127-mm-5qzv1rm2
+3. OS2U-3 [1x | Aircraft (strike-fighter) | Legendary]
+   Saran nama file: OS2U3.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/strike-fighter/os2u-3-4y7c9gfl
+4. Bofors Quadro SD (40 mm) [9x | Module (autocannon) | Legendary]
+   Saran nama file: BoforsQuadroSD.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/bofors-quadro-sd-40-mm-41hsm5zo
+5. 1.1"/75 Mark 2 (28 mm) [6x | Module (air-defence) | Legendary]
+   Saran nama file: 1175Mark2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/1175-mark-2-28-mm-6qxex4rm

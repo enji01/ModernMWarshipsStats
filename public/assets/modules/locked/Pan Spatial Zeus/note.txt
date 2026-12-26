@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: Pan Spatial Zeus
+Tier III | Hovercraft | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/pan-spatial-zeus-91snxwmh
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Zeus 551 Thunder (200 mm) [2x | Module (grenade-launcher) | Legendary]
+   Saran nama file: Zeus551Thunder.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/zeus-551-thunder-200-mm-2oirpxbe

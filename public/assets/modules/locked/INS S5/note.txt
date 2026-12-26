@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: INS S5
+Tier III | Submarine | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/s5-td9j70fl
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. K-15 Sagarika [1x | Module (missile-battery) | Legendary]
+   Saran nama file: K15Sagarika.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/k-15-sagarika-axdvr676

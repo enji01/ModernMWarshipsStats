@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: USS Midway (CV-41)
+Tier III | Carrier | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-midway-cv-41-1sfbndry
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. CRAW-M-41 [2x | Module (autocannon) | Epic]
+   Saran nama file: CRAWM41.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/craw-m-41-559shosr

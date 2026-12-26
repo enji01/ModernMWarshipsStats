@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: USS Arsenal Ship
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-arsenal-ship-cgu7mplv
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. AGS-155 Block 2 (155 mm) [1x | Module (cannon) | Rare]
+   Saran nama file: AGS155Block2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/ags-155-block-2-155-mm-1emel89i
+2. NG-MLRS (122 mm) [4x | Module (grenade-launcher) | Rare]
+   Saran nama file: NGMLRS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/ng-mlrs-122-mm-8g02v4cy

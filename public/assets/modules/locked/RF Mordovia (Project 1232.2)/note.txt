@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: RF Mordovia (Project 1232.2)
+Tier II | Hovercraft | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-project-12322-pomornik-bjafmis8
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Kh-35P [2x | Module (missile-battery) | Epic]
+   Saran nama file: Kh35P.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/kh-35p-dfz10mz3
+2. A-22P (140 mm) [2x | Module (grenade-launcher) | Epic]
+   Saran nama file: A22P.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/a-22p-140-mm-4fum2bs5

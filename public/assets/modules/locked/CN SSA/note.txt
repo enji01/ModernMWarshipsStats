@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: CN SSA
+Tier III | Submarine | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/cn-ssa-4a4pxtt9
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. YJ-20 TBM SSA [2x | Module (missile-battery) | Legendary]
+   Saran nama file: YJ20TBMSSA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/yj-20-tbm-ssa-4u4wvq3b
+2. SSA ATT [2x | Module (autocannon) | Epic]
+   Saran nama file: SSAATT.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/ssa-att-93giftfd
+3. HQ-16C SSA [1x | Module (air-defence) | Epic]
+   Saran nama file: HQ16CSSA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hq-16c-ssa-badlxto0

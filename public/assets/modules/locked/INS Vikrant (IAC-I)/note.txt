@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: INS Vikrant (IAC-I)
+Tier III | Carrier | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/ins-vikrant-iac-i-c8kh3nax
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Mk-75 76/62 (76 mm) [4x | Module (autocannon) | Epic]
+   Saran nama file: Mk757662.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mk-75-7662-76-mm-3l9toce5
+2. Barak-8ER [1x | Module (air-defence) | Epic]
+   Saran nama file: Barak8ER.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/barak-8er-e6lq76vh

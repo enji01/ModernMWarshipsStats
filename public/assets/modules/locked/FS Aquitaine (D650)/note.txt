@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: FS Aquitaine (D650)
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/fs-aquitaine-d650-alovu1b8
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. DTCN F17 [1x | Module (torpedo) | Legendary]
+   Saran nama file: DTCNF17.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/dtcn-f17-2f16jsjv
+2. Sadral [4x | Module (air-defence) | Legendary]
+   Saran nama file: Sadral.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/sadral-b36iycge

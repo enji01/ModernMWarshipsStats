@@ -1,0 +1,25 @@
+====================================================================
+KAPAL: IJN Kongo
+Tier II | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/ijn-kongo-eyttug0n
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Type 41 (356 mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: Type41.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/type-41-356-mm-6wy6bys4
+2. Type 89 (127 mm) [6x | Module (cannon) | Legendary]
+   Saran nama file: Type89.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/type-89-127-mm-3922nufq
+3. Aichi E13A1 [1x | Aircraft (strike-fighter) | Legendary]
+   Saran nama file: AichiE13A1.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/strike-fighter/aichi-e13a1-3kvxc7rp
+4. Type 41 (152 mm) [8x | Module (autocannon) | Legendary]
+   Saran nama file: Type41.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/type-41-152-mm-5svqk4td
+5. Type 96 (25 mm) [18x | Module (air-defence) | Legendary]
+   Saran nama file: Type96.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/type-96-25-mm-ec74zomj

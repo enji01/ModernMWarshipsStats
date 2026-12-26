@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: RF Shkval (Project 23560E)
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/rf-shkval-project-23560e-624laidz
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Blik [3x | Module (air-defence) | Legendary]
+   Saran nama file: Blik.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/blik-2pyp1yo3
+2. S-300FM [2x | Module (air-defence) | Legendary]
+   Saran nama file: S300FM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/s-300fm-99xgt73y
+3. S-400E [1x | Module (air-defence) | Legendary]
+   Saran nama file: S400E.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/s-400e-d857fyvd

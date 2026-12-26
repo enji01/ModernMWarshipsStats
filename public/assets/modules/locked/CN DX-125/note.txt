@@ -1,0 +1,28 @@
+====================================================================
+KAPAL: CN DX-125
+Tier III | Hovercraft | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/cn-dx-125-1ij43f2l
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Red Arrow 20/50 [1x | Module (missile-battery) | Legendary]
+   Saran nama file: RedArrow2050.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/red-arrow-2050-60sr4mp6
+2. ZPT-98A/3 (125 mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: ZPT98A3.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/zpt-98a3-125-mm-9h8is6qo
+3. PHH-11A [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: PHH11A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/phh-11a-cgmy4o8q
+4. WZ-11W [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: WZ11W.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/wz-11w-7ntxoj3q
+5. TW 200 [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: TW200.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/tw-200-7t6oy3a6
+6. LD35H [3x | Module (air-defence) | Legendary]
+   Saran nama file: LD35H.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/ld35h-7prnysq5

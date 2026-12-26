@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: FS Jeanne d'Arc
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/fs-jeanne-darc-5eak11dd
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. MM40 Block 3c [2x | Module (missile-battery) | Epic]
+   Saran nama file: MM40Block3c.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/mm40-block-3c-bgzbnrst
+2. CADAM Model 64 (100 mm) [4x | Module (cannon) | Epic]
+   Saran nama file: CADAMModel64.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/cadam-model-64-100-mm-a3iyv1op
+3. Sea-Ceptor JD [2x | Module (air-defence) | Epic]
+   Saran nama file: SeaCeptorJD.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/sea-ceptor-jd-87gphfts

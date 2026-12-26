@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: USS Fletcher (DD-992)
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-fletcher-dd-992-6oiru4je
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Mk 38 Mod 3 [4x | Module (autocannon) | Legendary]
+   Saran nama file: Mk38Mod3.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mk-38-mod-3-bo0xh8x5

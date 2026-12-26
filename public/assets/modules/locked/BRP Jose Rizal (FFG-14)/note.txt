@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: BRP Jose Rizal (FFG-14)
+Tier II | Frigate | Rarity: Rare
+Referensi mwstats.info: https://mwstats.info/ships/brp-jose-rizal-ffg-14-7heyloap
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. OTO Melara JR (76 mm) [1x | Module (cannon) | Legendary]
+   Saran nama file: OTOMelaraJR.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/oto-melara-jr-76-mm-95ecapei
+2. Sadral JR [2x | Module (air-defence) | Legendary]
+   Saran nama file: SadralJR.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/sadral-jr-3y9la0po

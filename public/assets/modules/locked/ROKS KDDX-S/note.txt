@@ -1,0 +1,28 @@
+====================================================================
+KAPAL: ROKS KDDX-S
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/roks-kddx-s-e50ctygf
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Chunmoo [1x | Module (missile-battery) | Legendary]
+   Saran nama file: Chunmoo.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/chunmoo-adplgbw7
+2. Chunmoo 2 [1x | Module (missile-battery) | Legendary]
+   Saran nama file: Chunmoo2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/chunmoo-2-dslqkb55
+3. KTSSM [1x | Module (missile-battery) | Legendary]
+   Saran nama file: KTSSM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/ktssm-7ew7pnsq
+4. KDDX-S Launcher (130mm) [2x | Module (grenade-launcher) | Legendary]
+   Saran nama file: KDDXSLauncher.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/kddx-s-launcher-130mm-5zv3f192
+5. MK 38 Mod 4 (30mm) [8x | Module (autocannon) | Epic]
+   Saran nama file: MK38Mod4.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mk-38-mod-4-30mm-f3mhg69c
+6. L-SAM [1x | Module (air-defence) | Epic]
+   Saran nama file: LSAM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/l-sam-1akzqtyf

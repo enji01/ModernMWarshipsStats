@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: IT Vittorio Veneto (C 550)
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/it-vittorio-veneto-c-550-9wby2bo2
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. OTO-Melara 76/62 Allargato (76 mm) [6x | Module (autocannon) | Epic]
+   Saran nama file: OTOMelara7662Allargato.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/oto-melara-7662-allargato-76-mm-6sz7e74x
+2. 40/L70 DARDO Type B (40 mm) [5x | Module (air-defence) | Epic]
+   Saran nama file: 40L70DARDOTypeB.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/40l70-dardo-type-b-40-mm-xnwcbyft
+3. RIM-67 Standard ER [1x | Module (air-defence) | Epic]
+   Saran nama file: RIM67StandardER.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-67-standard-er-cliky3dz

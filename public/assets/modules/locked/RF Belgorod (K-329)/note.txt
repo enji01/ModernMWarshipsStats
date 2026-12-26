@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: RF Belgorod (K-329)
+Tier III | Submarine | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-belgorod-k-329-dsfxrbn4
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. 9M730 Burevestnik [1x | Module (missile-battery) | Rare]
+   Saran nama file: 9M730Burevestnik.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/9m730-burevestnik-81nnl59x
+2. 2M39 Poseidon [1x | Module (torpedo) | Epic]
+   Saran nama file: 2M39Poseidon.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/2m39-poseidon-7ic3tsg3
+3. UET-1 Ichthyosaurus [1x | Module (torpedo) | Epic]
+   Saran nama file: UET1Ichthyosaurus.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/uet-1-ichthyosaurus-c0oqgp1c
+4. Luchnik-E [1x | Module (air-defence) | Rare]
+   Saran nama file: LuchnikE.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/luchnik-e-d7d6rzjg

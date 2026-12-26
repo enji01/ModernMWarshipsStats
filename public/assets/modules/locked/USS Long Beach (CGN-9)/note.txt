@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: USS Long Beach (CGN-9)
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-long-beach-cgn-9-608zj3qy
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Mk30 5/38 DP (127mm) [2x | Module (cannon) | Epic]
+   Saran nama file: Mk30538DP.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mk30-538-dp-127mm-5s3y0f9r
+2. RIM-66E [2x | Module (air-defence) | Epic]
+   Saran nama file: RIM66E.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-66e-c6a31luc

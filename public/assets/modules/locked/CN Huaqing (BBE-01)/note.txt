@@ -1,0 +1,28 @@
+====================================================================
+KAPAL: CN Huaqing (BBE-01)
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/cn-huaqing-bbe-01-7itucuns
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. H/PJ-100A (410mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: HPJ100A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/hpj-100a-410mm-1tqm0oab
+2. H/PJ-78E (203mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: HPJ78E.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/hpj-78e-203mm-7ca3wr79
+3. H/PJ-45E (130mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: HPJ45E.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/hpj-45e-130mm-46gijr5f
+4. EMGL Prototype [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: EMGLPrototype.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/emgl-prototype-bt1gptq0
+5. Phantom 3 [3x | Module (air-defence) | Legendary]
+   Saran nama file: Phantom3.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/phantom-3-enzax08r
+6. HQ-16C [3x | Module (air-defence) | Legendary]
+   Saran nama file: HQ16C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hq-16c-c7rchzfw

@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: HTMS Chang (LPD-792)
+Tier III | Assault Landing Ship | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/htms-chang-lpd-792-1pce59xv
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RIM-162C ESSM [1x | Module (air-defence) | Epic]
+   Saran nama file: RIM162CESSM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-162c-essm-2poynk4l

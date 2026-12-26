@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: USS Truxtun (CGN 35)
+Tier II | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-truxtun-cgn-35-cttin0ve
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RIM-66ET [1x | Module (air-defence) | Epic]
+   Saran nama file: RIM66ET.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-66et-alyjrdu8

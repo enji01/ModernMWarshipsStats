@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: FGS Bismarck (H-41V)
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/fgs-bismarck-h-41v-rjih0ip7
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. SK C/34V (380mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: SKC34V.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/sk-c34v-380mm-bsbps85s
+2. SK C/28V (150mm) [6x | Module (cannon) | Legendary]
+   Saran nama file: SKC28V.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/sk-c28v-150mm-113kgk0y
+3. Oerlikon KBA (25mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: OerlikonKBA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/oerlikon-kba-25mm-jxw3j52y
+4. MLG-27 (27mm) [4x | Module (air-defence) | Epic]
+   Saran nama file: MLG27.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/mlg-27-27mm-5g2u21tb

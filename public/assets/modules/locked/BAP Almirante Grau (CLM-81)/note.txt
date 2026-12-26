@@ -1,0 +1,25 @@
+====================================================================
+KAPAL: BAP Almirante Grau (CLM-81)
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/bap-almirante-grau-clm-81-wvu8elob
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Bofors M/42 AG (152 mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: BoforsM42AG.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/bofors-m42-ag-152-mm-8pzsdjp6
+2. Mi-171ShP [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: Mi171ShP.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/mi-171shp-8fkmrbib
+3. 40/L70 DARDO AG (40 mm) [2x | Module (air-defence) | Legendary]
+   Saran nama file: 40L70DARDOAG.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/40l70-dardo-ag-40-mm-4wnmi04z
+4. Bofors L/70 BOFI-R (40 mm) [4x | Module (air-defence) | Legendary]
+   Saran nama file: BoforsL70BOFIR.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/bofors-l70-bofi-r-40-mm-6pzx3och
+5. RIM-116 ER [1x | Module (air-defence) | Legendary]
+   Saran nama file: RIM116ER.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-116-er-bcvtr14t

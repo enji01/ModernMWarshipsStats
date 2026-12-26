@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: CN Type 039C
+Tier III | Submarine | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/cn-type-039c-467uigh3
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. YU-10/039C [1x | Module (torpedo) | Epic]
+   Saran nama file: YU10039C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/yu-10039c-hquszk8n

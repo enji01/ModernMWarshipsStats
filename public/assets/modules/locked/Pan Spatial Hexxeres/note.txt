@@ -1,0 +1,25 @@
+====================================================================
+KAPAL: Pan Spatial Hexxeres
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/pan-spatial-hexeres-9jao5h3f
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. SSM Scorpion [1x | Module (missile-battery) | Epic]
+   Saran nama file: SSMScorpion.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/ssm-scorpion-6ssdjsi6
+2. HXS-100 (100 mm) [1x | Module (cannon) | Epic]
+   Saran nama file: HXS100.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/hxs-100-100-mm-73b5xqs4
+3. HXS Launcher (200 mm) [2x | Module (grenade-launcher) | Epic]
+   Saran nama file: HXSLauncher.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/hxs-launcher-200-mm-8i7slzm1
+4. Pan Spatial Guntaur [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: PanSpatialGuntaur.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/pan-spatial-guntaur-bez952q8
+5. RIM-156A [2x | Module (air-defence) | Legendary]
+   Saran nama file: RIM156A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-156a-5fdejngn

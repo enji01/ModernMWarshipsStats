@@ -1,0 +1,28 @@
+====================================================================
+KAPAL: Pan Spatial Teton
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/pan-spatial-teton-t7nabh2n
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. M3 [1x | Module (missile-battery) | Legendary]
+   Saran nama file: M3.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/m3-98mitkhw
+2. Gneiss (406mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: Gneiss.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/gneiss-406mm-7fvwhfl3
+3. T-Launcher (254mm) [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: TLauncher.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/t-launcher-254mm-1q2fnemo
+4. AT-3 [1x | Module (torpedo) | Legendary]
+   Saran nama file: AT3.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/at-3-8lprwbhl
+5. T-MSAM [4x | Module (air-defence) | Legendary]
+   Saran nama file: TMSAM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/t-msam-66o7vnxk
+6. RIM-156A [1x | Module (air-defence) | Legendary]
+   Saran nama file: RIM156A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-156a-5fdejngn

@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: ROKS JSS
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/roks-jss-alzep9cb
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Haeseong II [1x | Module (missile-battery) | Epic]
+   Saran nama file: HaeseongII.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/haeseong-ii-al4g2e4v
+2. Hyunmoo-2B [1x | Module (missile-battery) | Epic]
+   Saran nama file: Hyunmoo2B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/hyunmoo-2b-epgqqhlp
+3. Hyunmoo-4 [2x | Module (missile-battery) | Epic]
+   Saran nama file: Hyunmoo4.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/hyunmoo-4-9sm7yrew
+4. L-SAM [2x | Module (air-defence) | Epic]
+   Saran nama file: LSAM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/l-sam-1akzqtyf

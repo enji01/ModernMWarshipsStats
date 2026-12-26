@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: CN CSTP
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/cn-cstp-2bdgawdc
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Gauss-CSTP (130 mm) [1x | Module (cannon) | Epic]
+   Saran nama file: GaussCSTP.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/gauss-cstp-130-mm-6758y3u0
+2. YU-CSTP (324 mm) [2x | Module (torpedo) | Epic]
+   Saran nama file: YUCSTP.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/yu-cstp-324-mm-6md5p4am
+3. LW-CSTP [1x | Module (air-defence) | Epic]
+   Saran nama file: LWCSTP.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/lw-cstp-9dg0yljk

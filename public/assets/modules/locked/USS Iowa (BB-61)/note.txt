@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: USS Iowa (BB-61)
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-iowa-bb-61-t4oh5bmo
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Mark 7-I (406 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: Mark7I.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-7-i-406-mm-a12dvej7
+2. Mark 12-I (127 mm) [6x | Module (cannon) | Legendary]
+   Saran nama file: Mark12I.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-12-i-127-mm-11lbdm5q
+3. RUR-5I ASROC [2x | Module (grenade-launcher) | Legendary]
+   Saran nama file: RUR5IASROC.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/rur-5i-asroc-8t9v8a7b
+4. Bofors 40 L/60 MK 12-I (40 mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: Bofors40L60MK12I.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/bofors-40-l60-mk-12-i-40-mm-4yfy7q55

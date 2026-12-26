@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: USS California (CGN 36)
+Tier III | Cruiser | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/uss-california-cgn-36-90lj2ubd
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RUR-5D ASROC [1x | Module (grenade-launcher) | Epic]
+   Saran nama file: RUR5DASROC.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/rur-5d-asroc-5lfvyth9
+2. RIM-161CF [1x | Module (air-defence) | Epic]
+   Saran nama file: RIM161CF.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-161cf-7m53lgqv

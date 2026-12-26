@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: BR Bahia (G40)
+Tier III | Assault Landing Ship | Rarity: Rare
+Referensi mwstats.info: https://mwstats.info/ships/br-bahia-g40-9cpbtzj5
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. 30/82 Compact (30 mm) [5x | Module (autocannon) | Epic]
+   Saran nama file: 3082Compact.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/3082-compact-30-mm-1jekx3hr
+2. SIMBAD-RC [6x | Module (air-defence) | Legendary]
+   Saran nama file: SIMBADRC.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/simbad-rc-9pmcrp9r

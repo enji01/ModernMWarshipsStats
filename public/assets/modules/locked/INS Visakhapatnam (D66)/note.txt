@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: INS Visakhapatnam (D66)
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/ins-visakhapatnam-d66-8umh6j1n
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Barak 8 [2x | Module (air-defence) | Epic]
+   Saran nama file: Barak8.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/barak-8-5dhku76t

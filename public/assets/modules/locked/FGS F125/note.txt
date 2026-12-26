@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: FGS F125
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/fgs-f125-2lmuvlns
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. OSU-35M (35 mm) [6x | Module (cannon) | Epic]
+   Saran nama file: OSU35M.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/osu-35m-35-mm-9ceh909d
+2. Hitrole-NT (12.7 mm) [6x | Module (autocannon) | Epic]
+   Saran nama file: HitroleNT.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/hitrole-nt-127-mm-5t7ddqk4
+3. IRIS-T SLX [2x | Module (air-defence) | Epic]
+   Saran nama file: IRISTSLX.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/iris-t-slx-8ztpbcfn

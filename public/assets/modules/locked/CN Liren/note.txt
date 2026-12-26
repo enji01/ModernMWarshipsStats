@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: CN Liren
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/cn-liren-75te7i2z
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. H/PJ-78A (203mm) [4x | Module (cannon) | Legendary]
+   Saran nama file: HPJ78A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/hpj-78a-100mm-f2abh2s9
+2. EMGL Prototype [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: EMGLPrototype.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/emgl-prototype-bt1gptq0
+3. HQ-16C [2x | Module (air-defence) | Legendary]
+   Saran nama file: HQ16C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hq-16c-c7rchzfw

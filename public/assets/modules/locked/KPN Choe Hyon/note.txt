@@ -1,0 +1,25 @@
+====================================================================
+KAPAL: KPN Choe Hyon
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/kpn-choe-hyon-bhknz0qx
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Pongae-5 [2x | Module (missile-battery) | Legendary]
+   Saran nama file: Pongae5.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/pongae-5-537f4m6w
+2. Hwasong-11A [1x | Module (missile-battery) | Legendary]
+   Saran nama file: Hwasong11A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/hwasong-11a-88ug65by
+3. CH-130 (130 mm) [1x | Module (cannon) | Legendary]
+   Saran nama file: CH130.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/ch-130-130-mm-6psua53j
+4. Bulsae-4 [4x | Module (grenade-launcher) | Legendary]
+   Saran nama file: Bulsae4.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/bulsae-4-c8je4atu
+5. ZRK Redut CH [1x | Module (air-defence) | Legendary]
+   Saran nama file: ZRKRedutCH.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/zrk-redut-ch-6nqu2opd

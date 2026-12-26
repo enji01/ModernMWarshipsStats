@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: JS Amagi
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/js-amagi-ccleev5x
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. HCM [1x | Module (missile-battery) | Legendary]
+   Saran nama file: HCM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/hcm-427xiraj
+2. Mark 45 Mod 5 Dual (127 mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: Mark45Mod5Dual.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-45-mod-5-dual-127-mm-3fkw5uw9
+3. Type 30 JEAG Block1 (40 mm) [4x | Module (autocannon) | Legendary]
+   Saran nama file: Type30JEAGBlock1.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/type-30-jeag-block1-40-mm-84pz9vxy
+4. RIM-156A [1x | Module (air-defence) | Legendary]
+   Saran nama file: RIM156A.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-156a-5fdejngn

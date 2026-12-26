@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: FS SNLE 3G
+Tier III | Submarine | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/fs-snle-3g-c91ef9c3
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. M51 (TN 75) [1x | Module (missile-battery) | Legendary]
+   Saran nama file: M51.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/m51-tn-75-z2rkrjc8

@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: HMS Paladin (D200)
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/hms-paladin-d200-ehn7qn9m
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Aster 30 Block 2 [2x | Module (air-defence) | Legendary]
+   Saran nama file: Aster30Block2.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/aster-30-block-2-8fm0xtp3

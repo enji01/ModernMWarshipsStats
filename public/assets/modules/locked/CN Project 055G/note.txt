@@ -1,0 +1,22 @@
+====================================================================
+KAPAL: CN Project 055G
+Tier III | Destroyer | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/cn-project-055g-f4zhuli5
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RG-055G (130 mm) [1x | Module (cannon) | Legendary]
+   Saran nama file: RG055G.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/rg-055g-130-mm-8kgpcibz
+2. Type 726-4A-24G [2x | Module (autocannon) | Legendary]
+   Saran nama file: Type7264A24G.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/type-726-4a-24g-29sf8hn8
+3. LY-1G [1x | Module (air-defence) | Legendary]
+   Saran nama file: LY1G.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/ly-1g-802dsa9y
+4. HQ-19 BMD [1x | Module (air-defence) | Legendary]
+   Saran nama file: HQ19BMD.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/hq-19-bmd-7uv5lgof

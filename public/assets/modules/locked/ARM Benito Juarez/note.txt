@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: ARM Benito Juarez
+Tier II | Frigate | Rarity: Rare
+Referensi mwstats.info: https://mwstats.info/ships/arm-benito-juarez-42gtwzal
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. CDL LS [2x | Module (air-defence) | Epic]
+   Saran nama file: CDLLS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/cdl-ls-5g942zfw

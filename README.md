@@ -1,77 +1,155 @@
 # MW Stats Localhost
 
-Aplikasi web kalkulator *loadout* dan katalog **Modern Warships** yang berjalan 100% di `localhost` dengan antarmuka *Dark Tactical Naval 1:1* ala `mwstats.info`.
+Website kalkulator *loadout* dan katalog **Modern Warships** yang berjalan 100% secara lokal (`localhost`) di komputermu sendiri — tanpa internet saat dipakai dan tanpa login/akun.
+
+---
 
 ## Fitur Utama
 
-- **Katalog Tempur Lengkap:** `Ships` (257), `Modules` (6 subkategori, 822 item), `Aircraft` (5 subkategori, 256 item), dan `Unmanned Vessels` (14 item) berbasis *static seed* ter-versioning (`src/db/seed/catalog.json`) yang otomatis mengisi SQLite lokal (`./data/mwstats.db`).
-- **Kustomisasi Slot Senjata:** Mengganti senjata pada slot terbuka (*available*), sementara slot `LOCKED` tetap terkunci permanen.
-- **Kalkulasi Dinamis DPM & Burst Damage:** Menghitung ulang *Maximum Potential DPM* dan *Burst Damage* (**Sebelum & Sesudah Upgrade**) beserta rincian *vs surface / air / underwater*.
-- **Manajemen Preset:** Simpan, lihat lewat menu sidebar `Preset`, edit, dan hapus racikan kapal ke SQLite lokal.
-- **Compare Hingga 3 Item:** Membandingkan hingga 3 item sejenis (*Ships/Presets*, *Modules*, *Aircraft*, atau *Unmanned Vessels*).
+- **Katalog Lengkap (Sesuai `mwstats.info`):**
+  - `Ships` (257 kapal), `Modules` (6 subkategori: *Missile batteries, Cannons, Grenade launchers, Torpedo launchers, Autocannons, Air defense*), `Aircraft` (5 subkategori: *Helicopter, Fighter, Strike fighter, Drone, Bomber*), dan `Unmanned Vessels`.
+  - Urutan rilis, deskripsi resmi tiap unit, serta daftar item publik di `Modules`, `Aircraft`, dan `Unmanned Vessels` sudah disesuaikan dengan `mwstats.info` (item `locked` bawaan kapal tidak mengotori halaman katalog).
+- **Pencarian & Filter Lengkap:** Kotak `Cari` global di sidebar, laci `Filter` (*Tier, Rarity, Type, Country*), dan tombol `Load All` untuk memuat seluruh item sekaligus.
+- **Tombol Upgrade Dinamis (`UP ON / OFF`):** Hitung dan lihat perubahan stats unit, *Maximum potential DPM*, serta *Burst damage* sebelum & sesudah upgrade secara langsung.
+- **Kustomisasi Senjata Kapal:** Ganti senjata pada slot terbuka (`available`) dengan preview gambar `1:1` dan validasi otomatis agar senjata `LOCKED` tidak bisa dipilih atau diubah.
+- **Simpan & Kelola Preset:** Simpan racikan kapal lengkap dengan *Nama Preset* dan *Catatan opsional*, lalu buka kembali, edit, atau hapus dari menu sidebar **Preset**.
+- **Compare Hingga 3 Unit / Preset:** Bandingkan hingga 3 item sejenis (*Ships/Presets, Modules, Aircraft, Unmanned Vessels*) lengkap di semua aspek statistik, termasuk kotak `+ Tambah Unit` untuk mengisi slot yang masih kosong.
 
-## Tech Stack
+---
 
-- **Framework:** Next.js (App Router, TypeScript)
-- **Styling:** Tailwind CSS v4 (`src/app/globals.css` — `@theme` *Dark Tactical Naval* tokens)
-- **Database:** SQLite lokal (`./data/mwstats.db`) via Drizzle ORM (`drizzle-orm/sqlite-proxy`) + `node:sqlite`
-- **Testing & Linting:** Vitest, Playwright, ESLint, `tsc --noEmit`
+## Panduan Step-by-Step: Dari Awal Sampai Website Bisa Dipakai
 
-## Prasyarat Lokal
+Ikuti langkah berurutan di bawah ini.
 
-- **Node.js** `22.14+` / `26.x` *(disertai `npm`)*
-- **Python** `3.8+` *(untuk skrip validasi & utilitas standar tanpa `pip install`)*
+### Langkah 1 — Pastikan Alat Dasar Sudah Terpasang
+Kamu hanya perlu 2 program gratis ini di komputermu:
+1. **Git** → unduh di [git-scm.com](https://git-scm.com/)
+2. **Node.js (versi 22 atau terbaru)** → unduh versi LTS di [nodejs.org](https://nodejs.org/)
 
-> **Catatan Windows PowerShell:** Jika perintah `npm` atau `npx` terblokir *ExecutionPolicy* (`npm.ps1 cannot be loaded`), gunakan **`npm.cmd`** dan **`npx.cmd`**.
-
-## Cara Clone, Install, & Menjalankan di Localhost
+Untuk memastikan keduanya sudah siap, buka terminal (**PowerShell** di Windows, atau **Terminal** di Mac/Linux), lalu ketik:
 
 ```powershell
-# 1. Clone repositori
+git --version
+node -v
+```
+*(Pastikan `node -v` menampilkan `v22.x.x` atau lebih tinggi, misalnya `v22.14.0` / `v24.x` / `v26.x`.)*
+
+---
+
+### Langkah 2 — Download (Clone) Repo Ini ke Komputermu
+Pilih folder tempat kamu mau menyimpan proyek (misalnya `Documents`), lalu jalankan:
+
+```powershell
 git clone https://github.com/enji01/mwstats.git
 cd mwstats
+```
 
-# 2. Install dependensi
+---
+
+### Langkah 3 — Install Paket yang Dibutuhkan
+Di dalam folder `mwstats`, jalankan perintah berikut:
+
+**Jika memakai Windows PowerShell:**
+```powershell
 npm.cmd install
+```
 
-# 3. (Opsional) Seed ulang database lokal manual (auto-seed sudah berjalan saat server/test dijalankan)
-npm.cmd run seed
+**Jika memakai Mac / Linux / Command Prompt:**
+```bash
+npm install
+```
+> **Kenapa pakai `npm.cmd` di Windows?** Karena PowerShell Windows sering memblokir `npm.ps1` dengan error *ExecutionPolicy*. Mengetik `npm.cmd` langsung menghindarinya tanpa perlu ubah setting Windows.
 
-# 4. Build produksi dan jalankan server lokal di localhost:3000 (direkomendasikan agar cepat & bersih)
+Tunggu sampai proses download paket selesai (`node_modules` terbentuk). Kamu cukup melakukan langkah ini sekali saja di awal (atau saat ada library baru ditambahkan).
+
+---
+
+### Langkah 4 — Build & Jalankan Website
+Sekarang build aplikasi dan nyalakan server lokalnya:
+
+```powershell
+npm.cmd run build ; npm.cmd run start
+```
+*(Di Mac/Linux/bash: `npm run build && npm run start`)*
+
+> **Catatan Database:** Kamu **tidak perlu** setting database manual. Saat website pertama kali dijalankan, SQLite lokal (`./data/mwstats.db`) otomatis dibuat dan diisi seluruh data unit dari `src/db/seed/catalog.json`.
+
+Setelah muncul tulisan **`Ready`** di terminal:
+1. Buka browser (Chrome, Edge, Firefox, dll.).
+2. Kunjungi alamat: **`http://localhost:3000`**
+3. Website sudah siap kamu pakai 100% offline!
+
+*(Jangan tutup jendela terminal selama website sedang dipakai. Untuk menghentikannya, tekan `Ctrl + C` di terminal.)*
+
+---
+
+### Langkah 5 — Cara Menyalakan Ulang di Hari Berikutnya & Cara Update
+
+- **Menyalakan lagi tanpa ada perubahan kode:**
+  Buka terminal di folder `mwstats`, cukup jalankan:
+  ```powershell
+  npm.cmd run start
+  ```
+- **Mengambil update terbaru dari GitHub (`git pull`):**
+  1. Jika server masih jalan, matikan dulu dengan `Ctrl + C`.
+  2. Tarik update terbaru lalu build ulang & jalankan:
+     ```powershell
+     git pull origin main
+     npm.cmd run build ; npm.cmd run start
+     ```
+  3. **Preset aman:** Preset kustomisasi yang sudah kamu simpan di `./data/mwstats.db` **tidak akan terhapus** saat kamu update atau restart server.
+
+---
+
+## Panduan Cara Memakai Website
+
+1. **Menjelajah Katalog & Memfilter Unit:**
+   - Gunakan menu sidebar di kiri: **Ships**, **Modules** *(klik panah atau subkategori)*, **Aircraft**, **Unmanned Vessels**, dan **Preset**.
+   - Pakai kotak **Cari** di kiri atas untuk mencari kapal/senjata/pesawat apa pun.
+   - Klik **Filter** di pojok kanan atas daftar untuk menyaring berdasarkan *Tier*, *Rarity*, *Type*, atau *Country*.
+   - Klik **Load All** di bagian bawah untuk langsung menampilkan seluruh daftar unit.
+
+2. **Membaca Statistik & Tombol `UP ON / OFF`:**
+   - Buka halaman detail unit mana saja (klik kartu unit atau tombol **View**).
+   - Aktifkan atau matikan switch **`UP ON / OFF`** di bagian *Statistics* untuk langsung melihat perbandingan *Maximum potential DPM*, *Burst damage*, dan statistik dasar sebelum vs sesudah upgrade penuh.
+
+3. **Mengkustomisasi Persenjataan Kapal & Menyimpan Preset:**
+   - Buka halaman kapal di **Ships**, lalu klik tombol **Kustomisasi** (di sebelah kiri tombol `Compare`).
+   - Slot bertanda **LOCKED** tidak bisa diubah (persenjataan tetap bawaan kapal).
+   - Slot terbuka bisa diganti dengan mengklik **Ganti Senjata** lalu memilih modul/pesawat/UUV yang sesuai *(hanya senjata unlocked yang tampil di pilihan)*.
+   - Kamu bisa menyalakan **`Filter sesuai Tier kapal`** atau switch **`UP ON / OFF`** pada *Preview Damage Kalkulasi*.
+   - Klik **Selesai** untuk melihat halaman statistik racikan barumu, lalu klik **Simpan Kustomisasi** untuk menyimpannya (isi *Nama Preset* + *Catatan* opsional).
+   - Buka menu sidebar **Preset** kapan saja untuk melihat, mengedit (**Edit Kustomisasi**), atau menghapus (**Hapus Kustomisasi**) racikanmu.
+
+4. **Membandingkan Hingga 3 Unit / Preset (`Compare`):**
+   - Klik tombol **Compare** pada kartu katalog, halaman kapal, atau halaman Preset untuk memasukkannya ke *Compare Tray* di bagian bawah layar (maksimal 3 unit sejenis).
+   - Klik **Bandingkan Sekarang** di tray untuk membuka halaman `/compare` 3 kolom yang menampilkan perbandingan lengkap seluruh statistik unit.
+   - Jika baru memilih 1 atau 2 unit, klik kotak **`+ Tambah Unit`** di kolom kosong untuk langsung menambahkan pembanding dari modal.
+
+---
+
+## Menambahkan Gambar Aset Baru (Untuk Pengelola Katalog)
+
+Struktur folder aset berada di `public/assets/`:
+- `public/assets/ships/`
+- `public/assets/modules/<kategori>/` (`missile-battery`, `cannon`, `grenade-launcher`, `torpedo`, `autocannon`, `air-defence`)
+- `public/assets/modules/locked/<Nama Kapal>/` *(berisi `note.txt` daftar senjata locked yang masih belum punya gambar di kapal tersebut)*
+- `public/assets/aircraft/<kategori>/` (`helicopter`, `fighter`, `strike-fighter`, `drone`, `bomber`)
+- `public/assets/uuvs/`
+
+Setelah menaruh file gambar (`.avif`, `.webp`, `.png`, `.jpg`) ke folder yang sesuai:
+```powershell
+npm.cmd run sync:assets
 npm.cmd run build ; npm.cmd run start
 ```
 
-Untuk menyalakan ulang server di lain waktu (tanpa perlu build ulang):
+---
 
-```powershell
-npm.cmd run start
-```
-
-*(Jika sedang mengembangkan kode dan ingin mode dev, gunakan `npm.cmd run dev`. Jika baru menambahkan gambar baru ke `public/assets/*`, jalankan `npm.cmd run sync:assets`.)*
-```
-
-Buka `http://localhost:3000` di browser.
-
-## Skrip & Verifikasi
+## Skrip Tambahan (Pengembang)
 
 ```powershell
 npm.cmd run typecheck   # Cek tipe TypeScript (tsc --noEmit)
-npm.cmd run lint        # Cek ESLint
+npm.cmd run lint        # Cek aturan ESLint
 npm.cmd run test        # Jalankan unit test Vitest
 npm.cmd run build       # Build produksi Next.js
 ```
-
-## Folder Aset Gambar Lokal
-
-Taruh gambar render unit (`.png` / `.webp`) pada folder berikut (tanpa file aset ikon terpisah):
-
-- `public/assets/ships/`
-- `public/assets/modules/`
-- `public/assets/aircraft/`
-- `public/assets/uuvs/`
-
-## Dokumen Proyek
-
-- [PRD.md](./PRD.md) — Spesifikasi produk, aktor, `RULE-N`, dan `FR-N`
-- [ROADMAP.md](./ROADMAP.md) — Peta eksekusi Epik 0 s.d. Epik 3
-- [ONBOARDING.md](./ONBOARDING.md) — Panduan setup toolchain & MCP lokal

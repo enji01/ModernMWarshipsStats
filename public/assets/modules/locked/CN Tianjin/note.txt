@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: CN Tianjin
+Tier III | Assault Carrier | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/cn-tianjin-f1sunz6c
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. FM-3000N [1x | Module (air-defence) | Epic]
+   Saran nama file: FM3000N.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/fm-3000n-ch1w0ukg

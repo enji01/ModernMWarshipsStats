@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: USS New Hampshire (BB-1011)
+Tier III | Battleship | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-new-hampshire-bb-1011-7m3ycl81
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. MK-37/41 (305mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: MK3741.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mk-3741-305mm-6bsvnntm
+2. Hammer [4x | Module (autocannon) | Epic]
+   Saran nama file: Hammer.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/hammer-dcfeczu1
+3. Cougar [1x | Aircraft (helicopter) | Epic]
+   Saran nama file: Cougar.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/cougar-b755ywsq

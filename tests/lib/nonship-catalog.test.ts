@@ -16,7 +16,15 @@ describe("E2-S1 Modules, Aircraft, and UUV Catalog Queries", () => {
     seedCatalog(sqlite, loadDefaultCatalog());
 
     const missiles = listModulesByCategory("missile-battery", sqlite);
-    expect(missiles.length).toBeGreaterThanOrEqual(120);
+    expect(missiles.length).toBe(123);
+    expect(missiles[0]?.slug).toBe("lrashm-3ufwf8kh");
+    expect(missiles[0]?.imagePath).toBe("/assets/modules/missile-battery/LRASHM.avif");
+
+    const lockedHidden = getModuleDetailBySlug("air-defence", "40l70-dardo-ag-40-mm-4wnmi04z", sqlite);
+    expect(lockedHidden).not.toBeNull();
+    const airDefences = listModulesByCategory("air-defence", sqlite);
+    expect(airDefences.length).toBe(72);
+    expect(airDefences.some((m) => m.slug === "40l70-dardo-ag-40-mm-4wnmi04z")).toBe(false);
 
     const lrashm = getModuleDetailBySlug("missile-battery", "lrashm-3ufwf8kh", sqlite);
     expect(lrashm).not.toBeNull();
@@ -31,7 +39,12 @@ describe("E2-S1 Modules, Aircraft, and UUV Catalog Queries", () => {
     seedCatalog(sqlite, loadDefaultCatalog());
 
     const strikers = listAircraftByCategory("strike-fighter", sqlite);
-    expect(strikers.length).toBeGreaterThanOrEqual(70);
+    expect(strikers.length).toBe(76);
+    expect(strikers[0]?.slug).toBe("fcas-9p7wsqc8");
+
+    const helis = listAircraftByCategory("helicopter", sqlite);
+    expect(helis.length).toBe(74);
+    expect(helis.some((a) => a.slug === "mi-171shp-8fkmrbib")).toBe(false);
 
     const f35 = getAircraftDetailBySlug("strike-fighter", "f-35-lightning-ii-g36p7izj", sqlite);
     expect(f35).not.toBeNull();
@@ -45,7 +58,8 @@ describe("E2-S1 Modules, Aircraft, and UUV Catalog Queries", () => {
     seedCatalog(sqlite, loadDefaultCatalog());
 
     const uuvs = listUuvs(sqlite);
-    expect(uuvs.length).toBeGreaterThanOrEqual(14);
+    expect(uuvs.length).toBe(14);
+    expect(uuvs[0]?.slug).toBe("sea-archer-b5246zui");
 
     const archer = getUuvDetailBySlug("sea-archer-b5246zui", sqlite);
     expect(archer).not.toBeNull();

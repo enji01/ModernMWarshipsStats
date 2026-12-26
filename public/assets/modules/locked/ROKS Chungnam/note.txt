@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: ROKS Chungnam
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/roks-ffx-batch-iii-1eaht3js
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. SSM-750K Sea Dragon [2x | Module (missile-battery) | Epic]
+   Saran nama file: SSM750KSeaDragon.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/ssm-750k-sea-dragon-cfn5wpqw
+2. MK 38 Mod 4 (30mm) [7x | Module (autocannon) | Epic]
+   Saran nama file: MK38Mod4.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/autocannon/mk-38-mod-4-30mm-f3mhg69c
+3. L-SAM [1x | Module (air-defence) | Epic]
+   Saran nama file: LSAM.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/l-sam-1akzqtyf

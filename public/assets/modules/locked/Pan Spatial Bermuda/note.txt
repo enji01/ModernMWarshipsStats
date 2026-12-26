@@ -1,0 +1,28 @@
+====================================================================
+KAPAL: Pan Spatial Bermuda
+Tier III | Submarine | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/pan-spatial-bermuda-6236okuv
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Atlas [1x | Module (missile-battery) | Legendary]
+   Saran nama file: Atlas.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/atlas-9uihk3c8
+2. Venom [1x | Module (missile-battery) | Legendary]
+   Saran nama file: Venom.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/venom-f5zwv7p6
+3. Wedge [1x | Module (missile-battery) | Legendary]
+   Saran nama file: Wedge.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/missile-battery/wedge-v4u1ebxj
+4. BMD Gauss (155 mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: BMDGauss.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/bmd-gauss-155-mm-ds8avilj
+5. Cyclone [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: Cyclone.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/cyclone-aykwj2ba
+6. RIM-161 Block IIB [2x | Module (air-defence) | Epic]
+   Saran nama file: RIM161BlockIIB.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-161-block-iib-4u9sb2vs

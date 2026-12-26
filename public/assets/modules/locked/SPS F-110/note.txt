@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: SPS F-110
+Tier III | Frigate | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/sps-f-110-bmfqyo8c
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. DTCN F17 [1x | Module (torpedo) | Legendary]
+   Saran nama file: DTCNF17.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/torpedo/dtcn-f17-2f16jsjv
+2. Sentinel 25 RFG (25mm) [4x | Module (air-defence) | Epic]
+   Saran nama file: Sentinel25RFG.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/sentinel-25-rfg-25mm-5rbcff6g

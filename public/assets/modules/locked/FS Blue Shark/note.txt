@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: FS Blue Shark
+Tier III | Frigate | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/fs-blue-shark-45c4bip0
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Remora-X [1x | Aircraft (helicopter) | Legendary]
+   Saran nama file: RemoraX.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/helicopter/remora-9-244ruifn

@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: JS Hyuga
+Tier III | Carrier | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/js-hyuga-bm82ei8n
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. RAD-20X [1x | Aircraft (drone) | Epic]
+   Saran nama file: RAD20X.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/aircraft/drone/rad-20x-7y52lrkc

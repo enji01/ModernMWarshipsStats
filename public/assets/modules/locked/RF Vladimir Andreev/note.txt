@@ -1,0 +1,13 @@
+====================================================================
+KAPAL: RF Vladimir Andreev
+Tier III | Assault Landing Ship | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/rf-vladimir-andreev-3vu7558r
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. S-400 VA [1x | Module (air-defence) | Epic]
+   Saran nama file: S400VA.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/s-400-va-2x9hjhpx

@@ -1,0 +1,19 @@
+====================================================================
+KAPAL: USS Boston (CAG-1)
+Tier III | Cruiser | Rarity: Legendary
+Referensi mwstats.info: https://mwstats.info/ships/uss-boston-cag-1-c1lpsv2n
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. Mark 15 (203 mm) [2x | Module (cannon) | Legendary]
+   Saran nama file: Mark15.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-15-203-mm-3jtivkmj
+2. Mark 12B (127 mm) [3x | Module (cannon) | Legendary]
+   Saran nama file: Mark12B.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/cannon/mark-12b-127-mm-eoaigljg
+3. RIM-161C [1x | Module (air-defence) | Legendary]
+   Saran nama file: RIM161C.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-161c-d0whh558

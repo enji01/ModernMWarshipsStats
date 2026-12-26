@@ -1,11 +1,23 @@
 # Folder Aset Render Lokal (`MW Stats Localhost`)
 
 Sesuai kesepakatan desain (`RULE-06` di `PRD.md`), proyek ini **tidak menggunakan file aset ikon atau bendera terpisah**.
-Silakan taruh gambar render unit (format `.png` atau `.webp`) ke folder kategori masing-masing:
+Taruh file gambar render unit (`.avif`, `.webp`, `.png`, atau `.jpg`) ke folder kategori masing-masing:
 
 - `public/assets/ships/` — Gambar render kapal (*Ships*)
-- `public/assets/modules/` — Gambar render modul (*Missile batteries, Cannons, Grenade launchers, Torpedo launchers, Autocannons, Air defense*)
-- `public/assets/aircraft/` — Gambar render pesawat (*Helicopter, Fighter, Strike fighter, Drone, Bomber*)
+- `public/assets/modules/` — Dipisah ke subfolder kategori:
+  - `missile-battery/`
+  - `cannon/`
+  - `grenade-launcher/`
+  - `torpedo/`
+  - `autocannon/`
+  - `air-defence/`
+  - `locked/<Nama Kapal>/` — Folder khusus senjata *locked* bawaan kapal *(lihat `note.txt` di dalam masing-masing folder kapal untuk daftar item yang perlu dicari)*
+- `public/assets/aircraft/` — Dipisah ke subfolder kategori:
+  - `helicopter/`
+  - `fighter/`
+  - `strike-fighter/`
+  - `drone/`
+  - `bomber/`
 - `public/assets/uuvs/` — Gambar render *Unmanned Vessels*
 
-Jika file gambar suatu item belum diisi, aplikasi akan menampilkan *placeholder* gelap yang rapi tanpa error.
+Setelah menambah atau memindahkan gambar, jalankan `npm.cmd run sync:assets` (di Windows) atau `npm run sync:assets` agar path gambar di katalog terhubung otomatis. Jika gambar suatu item belum tersedia, aplikasi tetap tampil rapi menggunakan *placeholder* gelap.

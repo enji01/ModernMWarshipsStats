@@ -1,0 +1,16 @@
+====================================================================
+KAPAL: JS Akizuki (DD-115)
+Tier III | Destroyer | Rarity: Epic
+Referensi mwstats.info: https://mwstats.info/ships/js-akizuki-dd-115-1xqixhgv
+====================================================================
+
+Daftar persenjataan LOCKED di kapal ini yang belum punya file gambar:
+Taruh file gambar (.avif / .webp / .png / .jpg) ke dalam folder ini,
+lalu jalankan perintah: npm.cmd run sync:assets
+
+1. M-270A2 MLRS (270 mm) [1x | Module (grenade-launcher) | Epic]
+   Saran nama file: M270A2MLRS.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/grenade-launcher/m-270a2-mlrs-270-mm-4825d72h
+2. RIM-161 Block IIB [3x | Module (air-defence) | Epic]
+   Saran nama file: RIM161BlockIIB.avif (atau .png / .webp / .jpg)
+   Link mwstats.info: https://mwstats.info/modules/air-defence/rim-161-block-iib-4u9sb2vs
